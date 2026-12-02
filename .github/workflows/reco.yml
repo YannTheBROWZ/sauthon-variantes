@@ -1,0 +1,103 @@
+name: Catalogue de la popup « Votre chambre idéale vous attend »
+
+# Recalcule chaque nuit le catalogue de la popup (prix, offres, disponibilité, photos) et le publie avec les autres
+# données : docs/reco/catalogue.json, copié par le serveur de Sauthon dans https://docs.sauthon.com/CRO/reco/.
+# Le code de la popup (docs/reco/popup.js) ne change qu'à chaque nouvelle version, poussée à la main.
+on:
+  schedule:
+    - cron: '30 2 * * *'
+    # second passage dans la journée : rattrape un échec du matin (flux ou site indisponible)
+    - cron: '20 14 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'reco/build/**'
+      - '.github/workflows/reco.yml'
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+  actions: read
+
+# même file que « Régénérer les variantes » : jamais deux publications des pages en même temps
+concurrency:
+  group: regenerer
+  cancel-in-progress: false
+
+jobs:
+  catalogue:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+      url: ${{ steps.deploiement.outputs.page_url || steps.deploiement_2.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Flux, disponibilité, pages de collection et photos
+        working-directory: reco/build
+        run: |
+          mkdir -p ../dist && cp ../../docs/reco/catalogue.json ../dist/data.json
+          python build_data.py --fetch
+          python fetch_dispo.py
+          python fetch_pages.py
+          python fetch_photos.py
+
+      - name: Construire et contrôler le catalogue
+        working-directory: reco/build
+        run: |
+          python build_data.py
+          python verifier_catalogue.py
+
+      - name: Archiver le catalogue dans le dépôt
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          F="reco/build/input/dispo.json reco/build/input/pages.json reco/build/input/photos.json"
+          mkdir -p "$RUNNER_TEMP"/reco && cp reco/dist/data.json "$RUNNER_TEMP"/reco/catalogue.json && cp $F "$RUNNER_TEMP"/reco/
+          git fetch --depth=1 origin main
+          git reset --hard origin/main
+          cp "$RUNNER_TEMP"/reco/catalogue.json docs/reco/catalogue.json
+          for f in $F; do cp "$RUNNER_TEMP/reco/$(basename "$f")" "$f"; done
+          git add docs/reco/catalogue.json $F
+          if git diff --cached --quiet; then
+            echo "Aucun changement"
+          else
+            git commit -m "Catalogue de la popup du $(date -u +'%Y-%m-%d %H:%M') UTC"
+            git push origin HEAD:main
+          fi
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+      # même nouvel essai que « Régénérer les variantes » quand GitHub liste l'archive des pages avec retard
+      - id: deploiement
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+
+      - name: Attendre que GitHub liste l'archive des pages
+        if: steps.deploiement.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for i in $(seq 1 30); do
+            n=$(gh api "repos/${{ github.repository }}/actions/runs/${{ github.run_id }}/artifacts?name=github-pages" --jq '.total_count' || echo 0)
+            if [ "${n:-0}" -ge 1 ]; then echo "Archive listée après $(((i - 1) * 10)) s d'attente."; exit 0; fi
+            sleep 10
+          done
+          echo "Archive toujours absente de la liste après 5 min : nouvel essai quand même."
+
+      - id: deploiement_2
+        if: steps.deploiement.outcome == 'failure'
+        uses: actions/deploy-pages@v4

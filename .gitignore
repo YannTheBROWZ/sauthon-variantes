@@ -14,3 +14,6 @@ generateur/verif.json
 generateur/rows-es.json
 generateur/rows-it.json
 generateur/*.tmp
+reco/build/input/feed.xml
+reco/build/out/
+reco/dist/

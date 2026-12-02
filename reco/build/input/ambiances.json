@@ -1,0 +1,233 @@
+{
+ "_lire": "Ambiances de la 1re question de la popup. « image » : photo de la fiche « produit » montrée sur la tuile. « cadre » (facultatif) : cadrage de la photo (object-position, ex. 50% 85%). « suite » (facultatif) : une ou deux photos qui prennent sa place l'une après l'autre, en fondu et en boucle (« produit » : celui de la tuile s'il n'est pas précisé ; « zoom » : agrandissement, pour cacher les bandes blanches de la photo ; plus petit que 1 = photo reculée, de 0.8 à 1 ; « decale » : marge à gauche en % de la tuile, pour centrer le meuble ; les marges sont le prolongement des bords de la photo, étiré à partir des « bords » [gauche, droite] : largeur unie de la photo, en %). « lits_ambiance » : photos des types de lit quand cette ambiance est choisie (sinon celles de « lits »). « coloris » : ambiance de chaque coloris (clé GAMME / coloris) ; « autre » = aucune des quatre. Plusieurs ambiances possibles : [\"naturel\", \"blanc\"].",
+ "source": "PROVISOIRE (photos de chaque coloris, double lecture du 30/11/2026) : à remplacer par la table de correspondance du client. « Touche de couleur » (nouveau libellé du 30/11/2026, tuile sauge, terracotta, bleu) : tout coloris dont un panneau, une porte, des barreaux ou le tissu sont en couleur, y compris bleu, rose et violet ; pas les gris, ni Arche Caramel (tons chauds), ni Basic Rose (meuble blanc, seuls les boutons sont roses)",
+ "ambiances": [
+  {
+   "cle": "naturel",
+   "libelle": "Tons naturels",
+   "produit": "4013",
+   "image": 51940,
+   "cadre": "50% 50%"
+  },
+  {
+   "cle": "chaud",
+   "libelle": "Tons plus chauds",
+   "produit": "3653",
+   "image": 52365
+  },
+  {
+   "cle": "touche",
+   "libelle": "Touche de couleur",
+   "produit": "3272",
+   "image": 42889,
+   "cadre": "50% 82%",
+   "zoom": 0.82,
+   "decale": 5,
+   "bords": [100, 4.5],
+   "suite": [
+    {
+     "produit": "3381",
+     "image": 43275,
+     "cadre": "50% 82%",
+     "zoom": 0.92,
+     "decale": 4,
+     "bords": [100, 3]
+    },
+    {
+     "produit": "2591",
+     "image": 39732,
+     "cadre": "50% 74%",
+     "zoom": 0.9,
+     "decale": 10
+    }
+   ]
+  },
+  {
+   "cle": "blanc",
+   "libelle": "Douceur du blanc",
+   "produit": "3625",
+   "image": 44555,
+   "cadre": "50% 90%",
+   "zoom": 0.92,
+   "decale": 19,
+   "bords": [4.5, 100]
+  }
+ ],
+ "lits": [
+  {
+   "cle": "berceau",
+   "produit": "2462",
+   "image": 39168,
+   "cadre": "50% 40%"
+  },
+  {
+   "cle": "couffin",
+   "produit": "3870",
+   "image": 48711,
+   "cadre": "50% 72%"
+  },
+  {
+   "cle": "classique",
+   "produit": "3032",
+   "image": 44843
+  },
+  {
+   "cle": "evolutif",
+   "produit": "3920",
+   "image": 50076,
+   "suite": [
+    {
+     "image": 50077,
+     "cadre": "50% 45%"
+    }
+   ]
+  },
+  {
+   "cle": "combine",
+   "produit": "3950",
+   "image": 50290,
+   "suite": [
+    {
+     "image": 50292,
+     "zoom": 1.1
+    }
+   ]
+  }
+ ],
+ "lits_ambiance": {
+  "chaud": [
+   { "cle": "couffin", "produit": "3289", "image": 42958 },
+   { "cle": "classique", "produit": "4121", "image": 53676, "cadre": "50% 95%" },
+   { "cle": "evolutif", "produit": "3645", "image": 44855, "suite": [{ "image": 44856 }] },
+   { "cle": "combine", "produit": "3946", "image": 50272, "suite": [{ "image": 50274 }] }
+  ],
+  "touche": [
+   { "cle": "berceau", "produit": "2423", "image": 39043, "cadre": "50% 30%" },
+   { "cle": "couffin", "produit": "3793", "image": 45294, "cadre": "50% 45%" },
+   { "cle": "classique", "produit": "2795", "image": 40676 },
+   { "cle": "evolutif", "produit": "2587", "image": 39718, "suite": [{ "image": 39722, "zoom": 0.86, "decale": 7 }] }
+  ],
+  "blanc": [
+   { "cle": "berceau", "produit": "2280", "image": 45087 },
+   { "cle": "couffin", "produit": "2962", "image": 43891 },
+   { "cle": "classique", "produit": "3031", "image": 44842 },
+   { "cle": "evolutif", "produit": "3624", "image": 53856, "suite": [{ "image": 53857 }] },
+   { "cle": "combine", "produit": "3623", "image": 44536, "suite": [{ "image": 44535 }] }
+  ]
+ },
+ "coloris": {
+  "1ER PRIX BLANC / ": "blanc",
+  "ACCESS / Bois": "naturel",
+  "ACCESS / Bois Blanc": "blanc",
+  "ALIX / ": "blanc",
+  "ANGELE / ": "blanc",
+  "ANTONIN / Bois": "naturel",
+  "ANTONIN / Bois Blanc": "naturel",
+  "ARCHE / Caramel": "chaud",
+  "ARCHE / Chêne sépia": "naturel",
+  "ARCHE / Sauge": "touche",
+  "ARCHE / Terracotta": "touche",
+  "ARTY / Chêne suave": "naturel",
+  "AZUR / ": "naturel",
+  "BAMBIN / Blanc et bois": "blanc",
+  "BAMBIN / Bois": "naturel",
+  "BAMBIN / Bois et Corail": "touche",
+  "BAMBIN / Bois et Gris Volcan": "naturel",
+  "BAMBIN / Bois et tilleul": "touche",
+  "BAMBIN / Corail": "touche",
+  "BAMBIN / Gris Volcan": "autre",
+  "BAMBIN / Tilleul": "touche",
+  "BASIC / Blanc": "blanc",
+  "BASIC / Gris": "blanc",
+  "BASIC / Rose": "blanc",
+  "BASILE / ": "naturel",
+  "BOHEME / ": "naturel",
+  "BOREALE / Bleu nuit": "touche",
+  "BOREALE / Corail": "touche",
+  "BOREALE / Gris Volcan": "autre",
+  "CAMILLE / ": "blanc",
+  "CANNELLE / ": "chaud",
+  "CHOCO / ": "chaud",
+  "COSY / ": "autre",
+  "DARKGREY / ": "autre",
+  "ECLIPSE / Blanc": "blanc",
+  "ECLIPSE / Bleu nuit": "touche",
+  "ECLIPSE / Bleu tilleul": "touche",
+  "ECLIPSE / Corail": "touche",
+  "ECLIPSE / Gris Volcan": "autre",
+  "ELEONORE / Kaki": "touche",
+  "ELODIE COULEUR / Bleu d'eau": "touche",
+  "ELODIE COULEUR / Gris clair": "autre",
+  "ESMEE / ": "touche",
+  "FIRST / Blanc": "blanc",
+  "FIRST / Blanc Bois": "blanc",
+  "FIRST / Vernis naturel": "naturel",
+  "GALOPIN / Blanc et bois": "naturel",
+  "GALOPIN / Corail et bois": "touche",
+  "GALOPIN / Gris Volcan et bois": "naturel",
+  "GALOPIN / Tilleul et bois": "touche",
+  "GALOPIN BLANC / ": "blanc",
+  "GRAPHIC / ": "blanc",
+  "HAPPY / ": "blanc",
+  "ILOT BEBE / ": "naturel",
+  "JOY NATUREL / Naturel": "blanc",
+  "LEAF / Leaf": "blanc",
+  "LOFT / Blanc": "blanc",
+  "LOFT / Bois": "naturel",
+  "LOUANE / ": "blanc",
+  "MELINEE / ": "naturel",
+  "MIAMI / Blanc et bois clair": "blanc",
+  "MIAMI / Bois clair": "naturel",
+  "MILANN / ": "blanc",
+  "MILK / Rose": "touche",
+  "MOKKA / Blanc": "blanc",
+  "MOKKA / Décor chêne Mokka": "chaud",
+  "MY LOVE / Chêne vintage": "naturel",
+  "NAO / Bois": "blanc",
+  "NATURE / ": "blanc",
+  "NEW YORK / ": [
+   "chaud",
+   "naturel"
+  ],
+  "NOVA / Argile Douce": "naturel",
+  "NOVA / Blanc Lin": "naturel",
+  "NOVA / Gris Volcan": "naturel",
+  "OPALE FIGUE / ": "touche",
+  "OPALINE / ": "naturel",
+  "ORSINO / ": [
+   "chaud",
+   "naturel"
+  ],
+  "PALOMA / Blanc et chêne": "blanc",
+  "PALOMA / Bois": "naturel",
+  "PETIT CHOU / ": "naturel",
+  "PETIT COEUR / ": "touche",
+  "PETIT NUAGE / ": "touche",
+  "PROMENONS NOUS / ": "touche",
+  "PURE / Blanc": "blanc",
+  "PURE / Blanc & Silex": "blanc",
+  "SCANDI / Gris": "autre",
+  "SCANDI / Naturel": "blanc",
+  "SERENA / ": "blanc",
+  "SEVENTIES / Blanc": "blanc",
+  "SEVENTIES / Bois": "naturel",
+  "SEVENTIES / Bois Blanc": "naturel",
+  "SEVENTIES / Sauge": "touche",
+  "SEVENTIES / Terracotta": "touche",
+  "SEVENTIES / Vanille": "naturel",
+  "SMILE / Chêne Silex": "autre",
+  "SMILE / Hêtre cendré": "naturel",
+  "SOLENE / ": "naturel",
+  "SUNLIGHT / ": "blanc",
+  "TEDDY / ": "blanc",
+  "TOKYO / Blanc": "naturel",
+  "TOKYO / Sauge": "touche",
+  "TOKYO / Terracotta": "touche",
+  "UP / Chêne Doré": [
+   "chaud",
+   "naturel"
+  ],
+  "UP / Chêne Silex": "autre",
+  "VANILLE / ": "blanc"
+ }
+}

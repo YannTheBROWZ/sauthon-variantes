@@ -1,0 +1,4169 @@
+{
+ "brut": [
+  {
+   "gamme": "ARCHE",
+   "coloris_commercial": "Chêne sépia",
+   "produits_ids": [
+    "3929",
+    "3933",
+    "3937",
+    "3941"
+   ],
+   "collections_flux": [
+    "ARCHE"
+   ],
+   "teinte_client": "Bois clair",
+   "teinte_detaillee": "chêne clair pâle, beige légèrement grisé ; tête de lit à tasseaux dans le même chêne",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "finition": "décor bois",
+   "hex_approx": "#D9C8B0",
+   "image_representative": "https://www.sauthon.com/50193-large_default/product.jpg",
+   "style": [
+    "scandinave",
+    "bohème",
+    "formes arrondies"
+   ],
+   "confiance": "haute",
+   "remarques": "Version 100 % bois : structure et tête de lit en arche dans le même chêne sépia. Sur les photos, c'est un bois pâle peu saturé (#DED0BC mesuré sous éclairage vif), plus clair et plus froid que le chêne de Nova. Titres corrects pour ces 4 produits."
+  },
+  {
+   "gamme": "ARCHE",
+   "coloris_commercial": "Caramel",
+   "produits_ids": [
+    "3930",
+    "3934",
+    "3938",
+    "3942"
+   ],
+   "collections_flux": [
+    "ARCHE"
+   ],
+   "teinte_client": "Bois clair",
+   "teinte_detaillee": "structure chêne sépia clair, tête de lit / panneau en arche caramel (ocre orangé)",
+   "teinte_secondaire": "caramel (panneau arche)",
+   "couleur_accent": "caramel/ocre",
+   "finition": "décor bois",
+   "hex_approx": "#D9C8B0",
+   "image_representative": "https://www.sauthon.com/50203-large_default/product.jpg",
+   "style": [
+    "scandinave",
+    "bohème",
+    "formes arrondies"
+   ],
+   "confiance": "haute",
+   "remarques": "Pastille de l'accent caramel ≈ #D49A62. Titres faux : le bureau 3938 et le lit junior 3942 sont intitulés « décor bois chêne sépia » sans mention de couleur, mais leurs photos montrent bien l'arche caramel (tuiles 9 et 13)."
+  },
+  {
+   "gamme": "ARCHE",
+   "coloris_commercial": "Sauge",
+   "produits_ids": [
+    "3931",
+    "3935",
+    "3939",
+    "3943"
+   ],
+   "collections_flux": [
+    "ARCHE"
+   ],
+   "teinte_client": "Bois clair",
+   "teinte_detaillee": "structure chêne sépia clair, tête de lit / panneau en arche vert sauge doux",
+   "teinte_secondaire": "vert sauge (panneau arche)",
+   "couleur_accent": "sauge/vert",
+   "finition": "décor bois",
+   "hex_approx": "#D9C8B0",
+   "image_representative": "https://www.sauthon.com/50210-large_default/product.jpg",
+   "style": [
+    "scandinave",
+    "bohème",
+    "formes arrondies"
+   ],
+   "confiance": "haute",
+   "remarques": "Pastille de l'accent sauge ≈ #B3C4B6. Titres faux : le bureau 3939 et le lit junior 3943 sont intitulés « décor bois chêne sépia » alors que leurs photos montrent l'arche sauge (tuiles 10 et 14)."
+  },
+  {
+   "gamme": "ARCHE",
+   "coloris_commercial": "Terracotta",
+   "produits_ids": [
+    "3932",
+    "3936",
+    "3940",
+    "3944"
+   ],
+   "collections_flux": [
+    "ARCHE"
+   ],
+   "teinte_client": "Bois clair",
+   "teinte_detaillee": "structure chêne sépia clair, tête de lit / panneau en arche terracotta rosé (vieux rose terreux)",
+   "teinte_secondaire": "terracotta rosé (panneau arche)",
+   "couleur_accent": "terracotta",
+   "finition": "décor bois",
+   "hex_approx": "#D9C8B0",
+   "image_representative": "https://www.sauthon.com/50217-large_default/product.jpg",
+   "style": [
+    "scandinave",
+    "bohème",
+    "formes arrondies"
+   ],
+   "confiance": "haute",
+   "remarques": "Pastille de l'accent terracotta ≈ #C98B79. Sur les photos, ce terracotta tire nettement vers le vieux rose, un parent pourrait le ranger dans « rose ». Titre faux pour le lit junior 3944 (« chêne sépia », photo terracotta, tuile 15). Le bureau 3940 est bien nommé « Arche terracotta »."
+  },
+  {
+   "gamme": "BOREALE",
+   "coloris_commercial": "Gris Volcan",
+   "produits_ids": [
+    "2570",
+    "2572",
+    "2574"
+   ],
+   "collections_flux": [
+    "BOREALE GRIS VOLCAN"
+   ],
+   "teinte_client": "Gris",
+   "teinte_detaillee": "panneaux gris anthracite mat, lisses, chants et pieds compas en bois clair naturel",
+   "teinte_secondaire": "bois clair naturel (pieds compas, lisses, plateau)",
+   "couleur_accent": "gris",
+   "finition": null,
+   "hex_approx": "#43413F",
+   "image_representative": "https://www.sauthon.com/39643-large_default/product.jpg",
+   "style": [
+    "scandinave",
+    "vintage / pieds compas"
+   ],
+   "confiance": "haute",
+   "remarques": "Le gris anthracite domine sur le lit bébé et l'armoire. Exception : sur le lit junior 2574, la tête et le pied sont en chêne naturel et seul le longeron est gris, donc le bois y domine. Coloris sans commode ni duo/trio dans le flux."
+  },
+  {
+   "gamme": "BOREALE",
+   "coloris_commercial": "Corail",
+   "produits_ids": [
+    "2577",
+    "2579"
+   ],
+   "collections_flux": [
+    "BOREALE CORAIL"
+   ],
+   "teinte_client": "Couleur",
+   "teinte_detaillee": "panneaux et barreaux corail vif (orangé rosé), lisses et pieds compas en chêne clair grisé",
+   "teinte_secondaire": "bois clair (chêne légèrement grisé sur les rendus 3D)",
+   "couleur_accent": "corail",
+   "finition": null,
+   "hex_approx": "#D8705A",
+   "image_representative": "https://www.sauthon.com/39689-large_default/product.jpg",
+   "style": [
+    "scandinave",
+    "vintage / pieds compas",
+    "coloré"
+   ],
+   "confiance": "haute",
+   "remarques": "Les deux visuels sont des rendus 3D sur fond blanc, sans photo d'ambiance. Seuls l'armoire et le lit bébé figurent dans le flux : pas de lit junior, de commode ni de duo/trio en corail."
+  },
+  {
+   "gamme": "BOREALE",
+   "coloris_commercial": "Bleu nuit",
+   "produits_ids": [
+    "2587",
+    "2589",
+    "2592",
+    "3515",
+    "3516"
+   ],
+   "collections_flux": [
+    "BOREALE BLEU NUIT"
+   ],
+   "teinte_client": "Couleur",
+   "teinte_detaillee": "panneaux, barreaux et façades bleu nuit (bleu pétrole profond), lisses, plateau et pieds compas en bois clair naturel",
+   "teinte_secondaire": "bois clair naturel (pieds compas, lisses, plateau)",
+   "couleur_accent": "bleu nuit",
+   "finition": null,
+   "hex_approx": "#2B4763",
+   "image_representative": "https://www.sauthon.com/52264-large_default/duo-lit-140x70-commode-boreale-bleu-nuit.jpg",
+   "style": [
+    "scandinave",
+    "vintage / pieds compas",
+    "coloré"
+   ],
+   "confiance": "haute",
+   "remarques": "Le bleu nuit domine sur le lit bébé, l'armoire et la commode (duo/trio). Sur le lit junior 2589 (rendu 3D), la tête et le pied sont en chêne clair grisé et seul le longeron est bleu, donc le bois y domine."
+  },
+  {
+   "gamme": "NOVA",
+   "coloris_commercial": "Gris Volcan",
+   "produits_ids": [
+    "2286",
+    "2348",
+    "2352",
+    "2356",
+    "2361",
+    "2365",
+    "2369",
+    "3145",
+    "3167"
+   ],
+   "collections_flux": [
+    "Nova"
+   ],
+   "teinte_client": "Bois clair",
+   "teinte_detaillee": "chêne naturel clair légèrement doré (plus grisé sur les rendus 3D), barreaux, tiroir de commode et bande centrale d'armoire gris anthracite",
+   "teinte_secondaire": "gris anthracite (barreaux, tiroir, bande d'armoire)",
+   "couleur_accent": "gris",
+   "finition": null,
+   "hex_approx": "#CFB08C",
+   "image_representative": "https://www.sauthon.com/38448-large_default/product.jpg",
+   "style": [
+    "scandinave",
+    "contemporain"
+   ],
+   "confiance": "moyenne",
+   "remarques": "Pastille de l'accent gris ≈ #3E3C3A. Le chêne de Nova est plus chaud et plus soutenu que le sépia d'Arche, à la limite de « Bois doré / miel », mais il reste perçu comme un bois clair naturel. Sur le rendu 3D du lit 2365, les barreaux paraissent gris ardoise un peu verdâtre : c'est bien le Gris Volcan, rendu différemment."
+  },
+  {
+   "gamme": "NOVA",
+   "coloris_commercial": "Blanc Lin",
+   "produits_ids": [
+    "2287",
+    "2349",
+    "2353",
+    "2357",
+    "2362",
+    "2366",
+    "2370",
+    "3146",
+    "3168"
+   ],
+   "collections_flux": [
+    "Nova"
+   ],
+   "teinte_client": "Bois clair",
+   "teinte_detaillee": "chêne naturel clair légèrement doré, barreaux, tiroir de commode et bande centrale d'armoire blanc lin (blanc cassé)",
+   "teinte_secondaire": "blanc lin (barreaux, tiroir, bande d'armoire)",
+   "couleur_accent": null,
+   "finition": null,
+   "hex_approx": "#CFB08C",
+   "image_representative": "https://www.sauthon.com/38453-large_default/product.jpg",
+   "style": [
+    "scandinave",
+    "contemporain",
+    "doux / lumineux"
+   ],
+   "confiance": "moyenne",
+   "remarques": "Le bois domine malgré le nom « Blanc Lin » : le blanc ne concerne que les barreaux et les détails. Le bois est le même chêne clair doré que pour Gris Volcan (à la limite de « Bois doré / miel »)."
+  },
+  {
+   "gamme": "NOVA",
+   "coloris_commercial": "Argile Douce",
+   "produits_ids": [
+    "2368"
+   ],
+   "collections_flux": [
+    "Nova"
+   ],
+   "teinte_client": "Bois clair",
+   "teinte_detaillee": "chêne naturel clair légèrement doré, tiroir de commode bleu-gris poudré",
+   "teinte_secondaire": "bleu-gris poudré (tiroir)",
+   "couleur_accent": "bleu clair",
+   "finition": null,
+   "hex_approx": "#CFB08C",
+   "image_representative": "https://www.sauthon.com/38839-large_default/product.jpg",
+   "style": [
+    "scandinave",
+    "contemporain"
+   ],
+   "confiance": "basse",
+   "remarques": "Nom trompeur : « Argile douce » évoque un ton terre ou beige rosé, mais la photo montre un tiroir bleu-gris poudré (≈ #728D99, entre bleu clair et gris). Seule la commode 2368 existe dans ce coloris : il manque le lit, l'armoire et les duo/trio. Coloris à vérifier auprès de Sauthon."
+  },
+  {
+   "gamme": "MILK",
+   "coloris_commercial": "Rose",
+   "produits_ids": [
+    "701",
+    "722"
+   ],
+   "collections_flux": [
+    "Milk"
+   ],
+   "teinte_client": "Blanc",
+   "teinte_detaillee": "blanc pur (montants, plateau, cadre), panneaux latéraux en bois clair blanchi (acacia/chêne pâle), barreaux et façade de tiroir rose pâle",
+   "teinte_secondaire": "bois clair blanchi (panneaux latéraux)",
+   "couleur_accent": "rose",
+   "finition": null,
+   "hex_approx": "#F4F2F1",
+   "image_representative": "https://www.sauthon.com/35506-large_default/lit-bebe-120x60-milk-rose.jpg",
+   "style": [
+    "classique doux",
+    "romantique",
+    "formes galbées"
+   ],
+   "confiance": "haute",
+   "remarques": "Pastille de l'accent rose ≈ #E8CFDC (rose poudré très pâle). Pastille du bois ≈ #CDBBAE. Seul le coloris Rose figure dans le flux, avec deux produits en détourage sur fond blanc (lit bébé et chevet), sans photo d'ambiance."
+  },
+  {
+   "gamme": "LOFT",
+   "coloris_commercial": "Blanc",
+   "produits_ids": [
+    "1301",
+    "2130"
+   ],
+   "collections_flux": [
+    "LOFTBLANC"
+   ],
+   "teinte_client": "Blanc",
+   "teinte_detaillee": "blanc pur mat",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "finition": null,
+   "hex_approx": "#F2F1EF",
+   "image_representative": "https://www.sauthon.com/36169-large_default/armoire-2-portes-avec-montants-loft-blanc.jpg",
+   "style": [
+    "contemporain",
+    "épuré"
+   ],
+   "confiance": "haute",
+   "remarques": "Tout est blanc (armoire et bibliothèque échelle). Le lit bébé Loft blanc apparaît dans l'ambiance de l'armoire mais n'est pas dans le flux."
+  },
+  {
+   "gamme": "LOFT",
+   "coloris_commercial": "Bois",
+   "produits_ids": [
+    "1307"
+   ],
+   "collections_flux": [
+    "LOFTBOIS"
+   ],
+   "teinte_client": "Gris",
+   "teinte_detaillee": "bois grisé et vieilli, gris-beige type bois flotté (portes), sur caisson et montants blancs",
+   "teinte_secondaire": "blanc (caisson, montants)",
+   "couleur_accent": null,
+   "finition": null,
+   "hex_approx": "#B5AC9C",
+   "image_representative": "https://www.sauthon.com/36201-large_default/armoire-2-portes-loft-bois.jpg",
+   "style": [
+    "contemporain",
+    "nature / bord de mer"
+   ],
+   "confiance": "moyenne",
+   "remarques": "Nom trompeur : « Loft Bois » ne désigne pas un bois chaud, mais un bois grisé/cérusé gris-beige (≈ #B5AC9C, faible saturation). On le range donc dans Gris, à la limite de « Bois clair ». Seule l'armoire est dans le flux. Un lit à panneaux dans ce bois grisé apparaît sur la photo d'ambiance mais n'est pas référencé."
+  },
+  {
+   "gamme": "PALOMA",
+   "coloris_commercial": "Paloma (blanc & chêne)",
+   "produits_ids": [
+    "3621",
+    "3622",
+    "3623",
+    "3624",
+    "3627",
+    "3628",
+    "3656",
+    "3659",
+    "3660",
+    "3661",
+    "3668",
+    "3674",
+    "3675"
+   ],
+   "collections_flux": [
+    "Paloma"
+   ],
+   "teinte_client": "Blanc",
+   "teinte_detaillee": "blanc pur avec détails en chêne clair naturel légèrement grisé (tiroir de lit, pieds compas, bande centrale d'armoire, chants)",
+   "teinte_secondaire": "Bois clair (chêne clair : tiroirs, pieds, bande verticale de l'armoire)",
+   "couleur_accent": null,
+   "finition": null,
+   "hex_approx": "#F2F0EC",
+   "image_representative": "https://www.sauthon.com/44547-large_default/lit-bebe-evolutif-140x70cm-paloma.jpg",
+   "style": [
+    "scandinave",
+    "moderne",
+    "pieds compas"
+   ],
+   "confiance": "haute",
+   "remarques": "Les titres ne précisent pas la couleur (juste « Paloma ») : visuellement c'est la version blanc + chêne clair. Exception partielle : le lit combiné évolutif 140x70 (3623) a une structure (côtés, socle) en chêne clair et des barreaux et façades blancs, donc un rendu plus équilibré bois/blanc que le reste de la gamme. Il reste rattaché à ce coloris."
+  },
+  {
+   "gamme": "PALOMA",
+   "coloris_commercial": "Paloma Bois",
+   "produits_ids": [
+    "3633",
+    "3634",
+    "3636",
+    "3665",
+    "3667"
+   ],
+   "collections_flux": [
+    "Paloma Bois"
+   ],
+   "teinte_client": "Bois clair",
+   "teinte_detaillee": "chêne clair naturel légèrement grisé/greige (ton froid), barreaux de lit crème très pâles",
+   "teinte_secondaire": "crème / blanc cassé (barreaux du lit)",
+   "couleur_accent": null,
+   "finition": null,
+   "hex_approx": "#C8B69E",
+   "image_representative": "https://www.sauthon.com/44604-large_default/lit-bebe-evolutif-140x70cm-paloma-bois.jpg",
+   "style": [
+    "scandinave",
+    "naturel",
+    "pieds compas"
+   ],
+   "confiance": "haute",
+   "remarques": "Tout-bois, contrairement à Paloma (blanc + chêne). Le chêne est plus pâle et plus grisé que celui de Tokyo ou My Love. Il n'y a pas de combiné ni de meuble à langer Paloma Bois dans le flux : seulement les lits 120x60 et 140x70, l'armoire et les trios (la commode apparaît sur les photos des trios)."
+  },
+  {
+   "gamme": "TOKYO",
+   "coloris_commercial": "Tokyo Blanc",
+   "produits_ids": [
+    "3378",
+    "3379",
+    "3380",
+    "3383",
+    "3424",
+    "3430",
+    "3553"
+   ],
+   "collections_flux": [
+    "TOKYO"
+   ],
+   "teinte_client": "Bois clair",
+   "teinte_detaillee": "chêne naturel clair au ton chaud (légèrement rosé/miel), porte coulissante blanche",
+   "teinte_secondaire": "blanc (porte de commode / petite porte d'armoire)",
+   "couleur_accent": null,
+   "finition": null,
+   "hex_approx": "#D4B08C",
+   "image_representative": "https://www.sauthon.com/52538-large_default/trio-lit-120x60-commode-armoire-tokyo-blanc.jpg",
+   "style": [
+    "japandi",
+    "naturel",
+    "claustra / lames verticales"
+   ],
+   "confiance": "haute",
+   "remarques": "Les lits 3378 (120x60) et 3379 (140x70 type Montessori) sont entièrement en chêne, sans porte colorée, et vont avec les 3 coloris : ils sont donc rattachés aux trois. Le titre de l'armoire 3383 ne précise pas de couleur, mais la photo montre une petite porte blanche, d'où son rattachement à Tokyo Blanc. Le chêne est clair mais plus chaud que Paloma Bois ; il reste à la limite de « doré »."
+  },
+  {
+   "gamme": "TOKYO",
+   "coloris_commercial": "Tokyo Terracotta",
+   "produits_ids": [
+    "3378",
+    "3379",
+    "3381",
+    "3384",
+    "3425",
+    "3431",
+    "3554"
+   ],
+   "collections_flux": [
+    "TOKYO"
+   ],
+   "teinte_client": "Bois clair",
+   "teinte_detaillee": "chêne naturel clair au ton chaud, porte coulissante terracotta",
+   "teinte_secondaire": null,
+   "couleur_accent": "terracotta",
+   "finition": null,
+   "hex_approx": "#D4B08C",
+   "image_representative": "https://www.sauthon.com/52540-large_default/trio-lit-120x60-commode-armoire-tokyo-terracotta.jpg",
+   "style": [
+    "japandi",
+    "naturel",
+    "claustra / lames verticales"
+   ],
+   "confiance": "haute",
+   "remarques": "Couleur de l'accent : environ #985B42, un terracotta brique rosé. L'accent ne concerne que la porte de la commode et la petite porte de l'armoire. Les lits 3378 et 3379 sont communs aux 3 coloris et entièrement en chêne."
+  },
+  {
+   "gamme": "TOKYO",
+   "coloris_commercial": "Tokyo Sauge",
+   "produits_ids": [
+    "3378",
+    "3379",
+    "3382",
+    "3385",
+    "3426",
+    "3432",
+    "3555"
+   ],
+   "collections_flux": [
+    "TOKYO"
+   ],
+   "teinte_client": "Bois clair",
+   "teinte_detaillee": "chêne naturel clair au ton chaud, porte coulissante vert sauge grisé",
+   "teinte_secondaire": null,
+   "couleur_accent": "sauge/vert",
+   "finition": null,
+   "hex_approx": "#D4B08C",
+   "image_representative": "https://www.sauthon.com/52542-large_default/trio-lit-120x60-commode-armoire-tokyo-sauge.jpg",
+   "style": [
+    "japandi",
+    "naturel",
+    "claustra / lames verticales"
+   ],
+   "confiance": "haute",
+   "remarques": "Couleur de l'accent : environ #848272, un sauge très grisé. Sur la photo de l'armoire 3385, la petite porte paraît plutôt bleu-vert pâle (effet de lumière) : c'est bien le même coloris sauge. Les lits 3378 et 3379 sont communs aux 3 coloris."
+  },
+  {
+   "gamme": "NAO",
+   "coloris_commercial": "Nao Bois (blanc & chêne gris)",
+   "produits_ids": [
+    "3045",
+    "3046",
+    "3049"
+   ],
+   "collections_flux": [
+    "NAO BOIS"
+   ],
+   "teinte_client": "Blanc",
+   "teinte_detaillee": "blanc pur avec éléments en décor bois gris (chêne grisé/silex) : dessus et fond du lit, caisson du combiné ; motifs d'étoiles gris",
+   "teinte_secondaire": "Gris (bois grisé type chêne silex)",
+   "couleur_accent": null,
+   "finition": null,
+   "hex_approx": "#F4F4F4",
+   "image_representative": "https://www.sauthon.com/41773-large_default/product.jpg",
+   "style": [
+    "classique",
+    "enfantin",
+    "motif étoiles"
+   ],
+   "confiance": "haute",
+   "remarques": "Le nom « Nao Bois » peut laisser croire à un meuble en bois, mais le blanc domine très largement. Le « bois » est un décor gris neutre (environ #908F8C), sans aucune teinte chaude. L'armoire est quasi entièrement blanche, avec des poignées étoiles grises."
+  },
+  {
+   "gamme": "LEAF",
+   "coloris_commercial": "Leaf (blanc & chêne gris)",
+   "produits_ids": [
+    "3052",
+    "3053",
+    "3055",
+    "3056"
+   ],
+   "collections_flux": [
+    "LEAF"
+   ],
+   "teinte_client": "Blanc",
+   "teinte_detaillee": "blanc pur avec éléments en décor bois gris (chêne grisé/silex) : fond de lit, caisson du combiné, structure de la commode ; poignées feuilles grises",
+   "teinte_secondaire": "Gris (bois grisé type chêne silex)",
+   "couleur_accent": null,
+   "finition": null,
+   "hex_approx": "#F4F4F4",
+   "image_representative": "https://www.sauthon.com/43955-large_default/product.jpg",
+   "style": [
+    "classique",
+    "sobre",
+    "motif feuilles"
+   ],
+   "confiance": "haute",
+   "remarques": "Même construction que Nao Bois : blanc dominant et bois gris neutre (environ #959595). Seul le motif change (feuilles au lieu d'étoiles). Les titres ne donnent aucune couleur ; il n'y a qu'un seul coloris."
+  },
+  {
+   "gamme": "MY LOVE",
+   "coloris_commercial": "Chêne vintage",
+   "produits_ids": [
+    "3920",
+    "3923",
+    "3924",
+    "3925"
+   ],
+   "collections_flux": [
+    "MY LOVE"
+   ],
+   "teinte_client": "Bois clair",
+   "teinte_detaillee": "chêne naturel clair légèrement doré (ton « vintage » jaune-miel doux), veinage marqué, pieds fuselés",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "finition": "décor bois",
+   "hex_approx": "#CDB38E",
+   "image_representative": "https://www.sauthon.com/50103-large_default/product.jpg",
+   "style": [
+    "vintage",
+    "rétro années 50-60",
+    "formes arrondies"
+   ],
+   "confiance": "moyenne",
+   "remarques": "Classement à la limite entre Bois clair et Bois doré / miel. Sur les 3 photos d'ambiance (3923, 3924, 3925), le chêne paraît clair naturel ; sur le packshot détouré du Little Big Bed (3920), il paraît nettement plus doré/jaune (environ #C0A376). L'armoire a des poignées dorées discrètes, mais pas de vraie couleur d'accent. Un seul coloris."
+  },
+  {
+   "gamme": "ACCESS",
+   "coloris_commercial": "Bois",
+   "produits_ids": [
+    "2783",
+    "2784",
+    "2786",
+    "3139",
+    "3161",
+    "3437"
+   ],
+   "teinte_client": "Bois clair",
+   "teinte_detaillee": "chêne clair naturel, ton sable légèrement chaud, uniforme (barreaux, tiroir, façades et côtés tout en bois)",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#C9A984",
+   "image_representative": "https://www.sauthon.com/52449-large_default/trio-lit-120x60-commode-armoire-access-bois.jpg",
+   "finition": "décor bois (chêne) avec barreaux bois naturel",
+   "style": [
+    "scandinave",
+    "naturel",
+    "pieds compas"
+   ],
+   "collections_flux": [
+    "ACCESS BOIS"
+   ],
+   "confiance": "haute",
+   "remarques": "Tout bois, sans blanc. Le chêne est un peu moins doré que celui d'UP Chêne Doré, d'où « Bois clair ». L'URL de l'image du duo 3139 contient « access-bois-blanc », mais la photo montre bien la version tout bois, conforme au titre."
+  },
+  {
+   "gamme": "ACCESS",
+   "coloris_commercial": "Bois Blanc",
+   "produits_ids": [
+    "2808",
+    "2809",
+    "2811",
+    "3138",
+    "3160",
+    "3434"
+   ],
+   "teinte_client": "Blanc",
+   "teinte_detaillee": "blanc pur (barreaux, tiroir de lit, façades de commode et portes d'armoire) sur structure en chêne clair sable",
+   "teinte_secondaire": "chêne clair (côtés et têtes de lit, cadres de commode et d'armoire, pieds compas)",
+   "couleur_accent": null,
+   "hex_approx": "#F4F2EE",
+   "image_representative": "https://www.sauthon.com/52438-large_default/trio-lit-120x60-commode-armoire-access-bois-blanc.jpg",
+   "finition": "blanc + décor bois (chêne)",
+   "style": [
+    "scandinave",
+    "bicolore",
+    "pieds compas"
+   ],
+   "collections_flux": [
+    "ACCESS BOIS BLANC"
+   ],
+   "confiance": "moyenne",
+   "remarques": "Vrai bicolore, à peu près 50/50. Le blanc domine sur l'armoire et la commode. Sur le lit vu de côté, les grands panneaux en chêne clair se voient plus. Classé Blanc pour le distinguer de la version tout bois : l'afficher aussi pour « Bois clair » via la teinte secondaire."
+  },
+  {
+   "gamme": "SCANDI",
+   "coloris_commercial": "Naturel",
+   "produits_ids": [
+    "3059",
+    "3061",
+    "3062",
+    "3063",
+    "3439",
+    "3440"
+   ],
+   "teinte_client": "Bois clair",
+   "teinte_detaillee": "bois naturel très pâle, beige rosé (type érable ou acacia blanchi), associé à du blanc",
+   "teinte_secondaire": "blanc (barreaux, pieds compas, portes de commode et d'armoire)",
+   "couleur_accent": null,
+   "hex_approx": "#D8C6B6",
+   "image_representative": "https://www.sauthon.com/43581-large_default/trio-lit-120x60-commode-armoire-scandi-naturel.jpg",
+   "finition": "décor bois + blanc",
+   "style": [
+    "scandinave",
+    "pieds compas",
+    "bicolore"
+   ],
+   "collections_flux": [
+    "SCANDI NATUREL"
+   ],
+   "confiance": "moyenne",
+   "remarques": "Bicolore bois pâle et blanc. Sur le lit, les panneaux de bois dominent. Sur l'armoire, les portes blanches dominent. Poignées en triangle noir, sans effet sur la teinte. Il n'y a pas de lit combiné dans ce coloris."
+  },
+  {
+   "gamme": "SCANDI",
+   "coloris_commercial": "Gris",
+   "produits_ids": [
+    "3039",
+    "3040",
+    "3042",
+    "3442"
+   ],
+   "teinte_client": "Gris",
+   "teinte_detaillee": "bois grisé clair à moyen (gris béton ou chêne cendré veiné), associé à du blanc",
+   "teinte_secondaire": "blanc (barreaux, pieds compas, portes de commode)",
+   "couleur_accent": null,
+   "hex_approx": "#A9A49C",
+   "image_representative": "https://www.sauthon.com/43597-large_default/duo-lit-120x60-commode-scandi-gris.jpg",
+   "finition": "décor bois grisé + blanc",
+   "style": [
+    "scandinave",
+    "pieds compas",
+    "bicolore"
+   ],
+   "collections_flux": [
+    "SCANDI GRIS"
+   ],
+   "confiance": "haute",
+   "remarques": "Pas d'armoire ni de lit 140x70 dans ce coloris dans le flux. Seul coloris Scandi avec un lit combiné (3040)."
+  },
+  {
+   "gamme": "UP",
+   "coloris_commercial": "Chêne Doré",
+   "produits_ids": [
+    "3134",
+    "3135",
+    "3136",
+    "3461",
+    "3462"
+   ],
+   "teinte_client": "Bois doré / miel",
+   "teinte_detaillee": "chêne doré chaud, moyen-clair, plus jaune et plus saturé que le chêne d'Access Bois",
+   "teinte_secondaire": "blanc (barreaux, tiroir de lit)",
+   "couleur_accent": null,
+   "hex_approx": "#C29868",
+   "image_representative": "https://www.sauthon.com/43759-large_default/duo-lit-chambre-transformable-etagere-armoire-up-chene-dore.jpg",
+   "finition": "décor chêne",
+   "style": [
+    "contemporain",
+    "évolutif",
+    "modulable"
+   ],
+   "collections_flux": [
+    "UP CHENE DORE"
+   ],
+   "confiance": "moyenne",
+   "remarques": "Se situe dans le haut clair de l'échelle « doré ». Un parent pourrait aussi le voir comme un bois clair chaud. Bien plus chaud et doré que la version Silex."
+  },
+  {
+   "gamme": "UP",
+   "coloris_commercial": "Chêne Silex",
+   "produits_ids": [
+    "3130",
+    "3131",
+    "3132",
+    "3463",
+    "3464"
+   ],
+   "teinte_client": "Gris",
+   "teinte_detaillee": "chêne grisé taupe (greige moyen, gris-brun), nettement plus brun que le Chêne Silex de la gamme Smile",
+   "teinte_secondaire": "blanc (barreaux, tiroir de lit)",
+   "couleur_accent": null,
+   "hex_approx": "#8C7D70",
+   "image_representative": "https://www.sauthon.com/43775-large_default/duo-lit-chambre-transformable-etagere-armoire-up-chene-silex.jpg",
+   "finition": "décor chêne grisé",
+   "style": [
+    "contemporain",
+    "évolutif",
+    "modulable"
+   ],
+   "collections_flux": [
+    "UP CHENE SILEX"
+   ],
+   "confiance": "moyenne",
+   "remarques": "Le nom « Chêne Silex » cache une teinte différente de celle de Smile : ici un taupe gris-brun moyen, pas un gris clair. Classé Gris parce qu'on le perçoit comme un bois grisé. Il pourrait aussi convenir à un parent qui cherche un bois moyen à foncé froid."
+  },
+  {
+   "gamme": "SMILE",
+   "coloris_commercial": "Hêtre cendré",
+   "produits_ids": [
+    "3081",
+    "3082",
+    "3083",
+    "3085",
+    "3457"
+   ],
+   "teinte_client": "Bois clair",
+   "teinte_detaillee": "bois blanchi très pâle (hêtre cendré, presque blanc crème veiné), associé à du blanc",
+   "teinte_secondaire": "blanc (barreaux, structure d'armoire, caisson du lit combiné)",
+   "couleur_accent": null,
+   "hex_approx": "#DDD5C8",
+   "image_representative": "https://www.sauthon.com/43725-large_default/duo-lit-chambre-transformable-armoire-smile-hetre-cendre.jpg",
+   "finition": "décor bois blanchi + blanc",
+   "style": [
+    "doux",
+    "enfantin",
+    "motifs nuage"
+   ],
+   "collections_flux": [
+    "SMILE"
+   ],
+   "confiance": "moyenne",
+   "remarques": "Ce coloris n'est nommé que dans le titre du duo 3457 (« Hêtre cendré »). Les autres titres disent seulement « Smile », et la collection du flux s'appelle simplement SMILE. Le lit combiné 3082 est surtout blanc (seule la porte est en bois pâle) et pourrait aussi relever de « Blanc ». Sur la photo plus ancienne du duo, le bois paraît un peu plus beige naturel que sur les rendus récents. Les titres des duos mentionnent une armoire, mais les photos montrent seulement le lit combiné."
+  },
+  {
+   "gamme": "SMILE",
+   "coloris_commercial": "Chêne Silex",
+   "produits_ids": [
+    "3086",
+    "3087",
+    "3090",
+    "3458"
+   ],
+   "teinte_client": "Gris",
+   "teinte_detaillee": "bois grisé clair à moyen, gris neutre veiné",
+   "teinte_secondaire": "blanc (barreaux, structure d'armoire, caisson du lit combiné)",
+   "couleur_accent": null,
+   "hex_approx": "#A5A39C",
+   "image_representative": "https://www.sauthon.com/43733-large_default/duo-lit-chambre-transformable-armoire-smile-chene-silex.jpg",
+   "finition": "décor chêne grisé + blanc",
+   "style": [
+    "doux",
+    "enfantin",
+    "motifs nuage"
+   ],
+   "collections_flux": [
+    "SMILE CHENE SILEX"
+   ],
+   "confiance": "haute",
+   "remarques": "Gris nettement plus froid et plus clair que le Chêne Silex d'UP. Pas de lit 140x70 dans ce coloris dans le flux."
+  },
+  {
+   "gamme": "TEDDY",
+   "coloris_commercial": "unique",
+   "produits_ids": [
+    "3033",
+    "3034",
+    "3035",
+    "3036"
+   ],
+   "teinte_client": "Blanc",
+   "teinte_detaillee": "blanc pur, avec motifs d'ourson gravés gris-mauve sur les panneaux",
+   "teinte_secondaire": "bois grisé clair (côtés et arrière du lit, structure de commode et d'armoire)",
+   "couleur_accent": null,
+   "hex_approx": "#F5F5F3",
+   "image_representative": "https://www.sauthon.com/41722-large_default/product.jpg",
+   "finition": "blanc + décor bois grisé",
+   "style": [
+    "classique",
+    "enfantin",
+    "motif ourson"
+   ],
+   "collections_flux": [
+    "TEDDY"
+   ],
+   "confiance": "haute",
+   "remarques": "Un seul coloris, sans nom dans les titres. Le bois grisé clair se voit surtout sur la structure du lit combiné 3034 (côté de la commode), mais les façades blanches dominent partout."
+  },
+  {
+   "gamme": "SEVENTIES",
+   "coloris_commercial": "Bois Blanc",
+   "produits_ids": [
+    "1816",
+    "2095",
+    "2100",
+    "2377",
+    "3150",
+    "3171"
+   ],
+   "teinte_client": "Bois clair",
+   "teinte_detaillee": "chêne clair naturel (décor type sonoma), légèrement chaud, associé à du blanc pur ; pieds compas en bois clair",
+   "teinte_secondaire": "Blanc (barreaux et traverses du lit, porte de la commode, portes de l'armoire)",
+   "couleur_accent": null,
+   "finition": "décor bois",
+   "hex_approx": "#d3b696",
+   "image_representative": "https://www.sauthon.com/52110-large_default/duo-lit-120x60-commode-seventies-bois-blanc.jpg",
+   "collections_flux": [
+    "SEVENTIES"
+   ],
+   "style": [
+    "scandinave",
+    "vintage 70s",
+    "pieds compas"
+   ],
+   "confiance": "haute",
+   "remarques": "Les lits 1816 et 2095 et le lit junior 2377 n'ont pas de coloris dans leur titre. Les photos montrent la version bois + blanc (panneaux chêne, barreaux blancs). Sur la commode, 3 tiroirs sont en chêne et 1 porte est blanche : le bois domine. Sur l'armoire 2100, les façades sont plutôt blanches et la structure en chêne. Sur les photos au mur bleu nuit, le chêne paraît un peu plus doré que sur les photos récentes, mais il reste clair."
+  },
+  {
+   "gamme": "SEVENTIES",
+   "coloris_commercial": "Blanc",
+   "produits_ids": [
+    "3151",
+    "3172"
+   ],
+   "teinte_client": "Blanc",
+   "teinte_detaillee": "blanc pur sur les façades de la commode, structure et dessus en chêne clair ; lit identique à la version Bois Blanc",
+   "teinte_secondaire": "Bois clair (structure de la commode, panneaux du lit, pieds)",
+   "couleur_accent": null,
+   "finition": "décor bois",
+   "hex_approx": "#eeeeec",
+   "image_representative": "https://www.sauthon.com/52119-large_default/duo-lit-120x60-commode-seventies-blanc.jpg",
+   "collections_flux": [
+    "SEVENTIES"
+   ],
+   "style": [
+    "scandinave",
+    "vintage 70s",
+    "pieds compas"
+   ],
+   "confiance": "moyenne",
+   "remarques": "Ce coloris ne se distingue du Bois Blanc que par la commode aux façades entièrement blanches. Le lit (chêne + barreaux blancs) et l'armoire (chêne + portes blanches) sont les mêmes. Sur l'ensemble de la chambre, le blanc et le bois clair sont à peu près à égalité. Le titre du trio 3172, « commode + commode », semble faux : la photo montre lit + commode blanche + armoire."
+  },
+  {
+   "gamme": "SEVENTIES",
+   "coloris_commercial": "Bois",
+   "produits_ids": [
+    "3274"
+   ],
+   "teinte_client": "Bois clair",
+   "teinte_detaillee": "chêne clair naturel entièrement bois (décor type sonoma), ton sable légèrement chaud",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "finition": "décor bois",
+   "hex_approx": "#dcc2a8",
+   "image_representative": "https://www.sauthon.com/42903-large_default/product.jpg",
+   "collections_flux": [
+    "SEVENTIES"
+   ],
+   "style": [
+    "scandinave",
+    "vintage 70s",
+    "pieds compas"
+   ],
+   "confiance": "haute",
+   "remarques": "Armoire entièrement en chêne. On la voit en fond des ambiances Vanille, Sauge et Terracotta, dont elle est le complément naturel. Dans ces duos, le lit est aussi entièrement en bois, barreaux compris, alors que les lits vendus seuls (1816, 2095) ont des barreaux blancs. Aucun lit « tout bois » vendu seul n'apparaît dans le flux."
+  },
+  {
+   "gamme": "SEVENTIES",
+   "coloris_commercial": "Vanille",
+   "produits_ids": [
+    "3448"
+   ],
+   "teinte_client": "Bois clair",
+   "teinte_detaillee": "chêne clair naturel ; lit tout bois, barreaux compris",
+   "teinte_secondaire": null,
+   "couleur_accent": "vanille / crème (porte de la commode)",
+   "finition": "décor bois",
+   "hex_approx": "#d6c0a2",
+   "image_representative": "https://www.sauthon.com/52233-large_default/duo-lit-140x70-commode-seventies-vanille.jpg",
+   "collections_flux": [
+    "SEVENTIES"
+   ],
+   "style": [
+    "scandinave",
+    "vintage 70s",
+    "pieds compas"
+   ],
+   "confiance": "haute",
+   "remarques": "Seule la porte de gauche de la commode est couleur vanille (crème chaud, #e8dcc4 environ). Tout le reste est en chêne clair. L'accent est très discret, proche d'un blanc cassé."
+  },
+  {
+   "gamme": "SEVENTIES",
+   "coloris_commercial": "Sauge",
+   "produits_ids": [
+    "3449"
+   ],
+   "teinte_client": "Bois clair",
+   "teinte_detaillee": "chêne clair naturel ; lit tout bois, barreaux compris",
+   "teinte_secondaire": null,
+   "couleur_accent": "sauge/vert",
+   "finition": "décor bois",
+   "hex_approx": "#d6bea0",
+   "image_representative": "https://www.sauthon.com/52243-large_default/duo-lit-140x70-commode-seventies-sauge.jpg",
+   "collections_flux": [
+    "SEVENTIES"
+   ],
+   "style": [
+    "scandinave",
+    "vintage 70s",
+    "pieds compas"
+   ],
+   "confiance": "haute",
+   "remarques": "Seule la porte de gauche de la commode est vert sauge grisé (#8a978a environ). Tout le reste est en chêne clair."
+  },
+  {
+   "gamme": "SEVENTIES",
+   "coloris_commercial": "Terracotta",
+   "produits_ids": [
+    "3450"
+   ],
+   "teinte_client": "Bois clair",
+   "teinte_detaillee": "chêne clair naturel ; lit tout bois, barreaux compris",
+   "teinte_secondaire": null,
+   "couleur_accent": "terracotta",
+   "finition": "décor bois",
+   "hex_approx": "#d6bea0",
+   "image_representative": "https://www.sauthon.com/52254-large_default/duo-lit-140x70-commode-seventies-terracotta.jpg",
+   "collections_flux": [
+    "SEVENTIES"
+   ],
+   "style": [
+    "scandinave",
+    "vintage 70s",
+    "pieds compas"
+   ],
+   "confiance": "haute",
+   "remarques": "Seule la porte de gauche de la commode est terracotta, un rose-brique (#b0654f environ). Tout le reste est en chêne clair."
+  },
+  {
+   "gamme": "SERENA",
+   "coloris_commercial": "unique",
+   "produits_ids": [
+    "2090",
+    "2091",
+    "2093",
+    "3152",
+    "3173",
+    "3610"
+   ],
+   "teinte_client": "Blanc",
+   "teinte_detaillee": "blanc pur mat ; pieds arqués, chants et dessus de commode en bois clair (hêtre/bouleau naturel)",
+   "teinte_secondaire": "Bois clair (pieds arqués, dessus de commode et d'armoire, chants)",
+   "couleur_accent": null,
+   "finition": null,
+   "hex_approx": "#f2f3f3",
+   "image_representative": "https://www.sauthon.com/52330-large_default/duo-lit-140x70-commode-serena.jpg",
+   "collections_flux": [
+    "SERENA"
+   ],
+   "style": [
+    "scandinave",
+    "épuré",
+    "pieds arqués bois"
+   ],
+   "confiance": "haute",
+   "remarques": "Un seul coloris, sans nom dans les titres. Il est cohérent sur toutes les photos : meubles blancs, avec le bois clair seulement en touches (pieds, dessus, chants)."
+  },
+  {
+   "gamme": "ARTY",
+   "coloris_commercial": "Chêne suave",
+   "produits_ids": [
+    "2594",
+    "2595",
+    "2598",
+    "2599",
+    "3153",
+    "3174",
+    "3607",
+    "3950",
+    "3951",
+    "3952"
+   ],
+   "teinte_client": "Bois clair",
+   "teinte_detaillee": "chêne naturel clair et chaud, aux reflets dorés/jaunes, grain visible ; lit tout bois, barreaux compris ; poignées laiton",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "finition": "décor bois",
+   "hex_approx": "#d2b48e",
+   "image_representative": "https://www.sauthon.com/52505-large_default/trio-lit-120x60-commode-armoire-arty.jpg",
+   "collections_flux": [
+    "ARTY"
+   ],
+   "style": [
+    "vintage",
+    "scandinave",
+    "naturel"
+   ],
+   "confiance": "moyenne",
+   "remarques": "Un seul coloris. Le nom « chêne suave » n'apparaît que dans les titres 3951 et 3952, mais toutes les photos montrent le même bois. Ce chêne est un peu plus jaune/doré que celui de Seventies ou d'Antonin, et l'ambiance 3174 accentue ce côté miel. Il reste toutefois clair : il est à la limite de « Bois doré / miel », mais je le classe en Bois clair."
+  },
+  {
+   "gamme": "ANTONIN",
+   "coloris_commercial": "Bois",
+   "produits_ids": [
+    "2610",
+    "2613",
+    "2619",
+    "2621",
+    "3157"
+   ],
+   "teinte_client": "Bois clair",
+   "teinte_detaillee": "chêne clair beige type sonoma, ton neutre à peine chaud, grain de sciage marqué ; barreaux et traverses du lit blancs",
+   "teinte_secondaire": "Blanc (barreaux et traverses du lit uniquement)",
+   "couleur_accent": null,
+   "finition": "décor bois",
+   "hex_approx": "#dcc4a8",
+   "image_representative": "https://www.sauthon.com/52145-large_default/duo-lit-120x60-commode-antonin-bois.jpg",
+   "collections_flux": [
+    "ANTONIN"
+   ],
+   "style": [
+    "contemporain",
+    "classique",
+    "tiroir de lit"
+   ],
+   "confiance": "haute",
+   "remarques": "Incohérence : le titre du duo 3157 dit « Bois Blanc », mais sa photo et le nom de son image (« antonin-bois ») montrent la version tout bois. Je l'ai rattaché ici d'après la photo. Le lit combiné évolutif 2621 n'a pas de coloris dans son titre ; sa photo montre la version Bois (commode 4 tiroirs en chêne)."
+  },
+  {
+   "gamme": "ANTONIN",
+   "coloris_commercial": "Bois Blanc",
+   "produits_ids": [
+    "2611",
+    "2620",
+    "3158"
+   ],
+   "teinte_client": "Bois clair",
+   "teinte_detaillee": "chêne clair beige type sonoma, associé à des panneaux blanc pur (panneaux d'extrémité du lit, une porte de l'armoire, tiroir haut de la commode)",
+   "teinte_secondaire": "Blanc",
+   "couleur_accent": null,
+   "finition": "décor bois",
+   "hex_approx": "#dcc4a8",
+   "image_representative": "https://www.sauthon.com/52150-large_default/duo-lit-120x60-commode-antonin-bois-blanc.jpg",
+   "collections_flux": [
+    "ANTONIN"
+   ],
+   "style": [
+    "contemporain",
+    "classique",
+    "tiroir de lit"
+   ],
+   "confiance": "haute",
+   "remarques": "Incohérence : le titre du duo 3158 dit « Bois », mais sa photo et le nom de son image (« antonin-bois-blanc ») montrent la version bois + blanc. Je l'ai rattaché ici d'après la photo. Le bois domine sur l'armoire (1 porte blanche sur 2) et sur la commode (1 tiroir blanc sur 3). Sur le lit, le blanc est à peu près à égalité avec le bois."
+  },
+  {
+   "gamme": "ELEONORE",
+   "coloris_commercial": "Kaki",
+   "produits_ids": [
+    "2795",
+    "2796",
+    "2798",
+    "3140",
+    "3162",
+    "3609"
+   ],
+   "teinte_client": "Couleur",
+   "teinte_detaillee": "vert kaki / olive grisé uni mat, sur tout le meuble (pieds compris)",
+   "teinte_secondaire": "Bois clair (plateau de la commode et dessus de l'armoire, en chêne clair)",
+   "couleur_accent": "kaki",
+   "finition": null,
+   "hex_approx": "#7c8268",
+   "image_representative": "https://www.sauthon.com/52456-large_default/trio-lit-120x60-commode-armoire-eleonore-kaki.jpg",
+   "collections_flux": [
+    "ELEONORE KAKI"
+   ],
+   "style": [
+    "classique chic",
+    "moderne",
+    "rainures décoratives"
+   ],
+   "confiance": "haute",
+   "remarques": "Un seul coloris dans le flux (collection « ELEONORE KAKI »). Le vert kaki recouvre tout le meuble, sauf un fin plateau en chêne clair sur la commode et l'armoire. Dans les photos, la teinte mesurée tire vers le gris-olive à cause de l'éclairage, mais on la perçoit bien comme un vert kaki. D'autres coloris d'Eléonore existent peut-être chez Sauthon, mais ils ne sont pas dans ce flux."
+  },
+  {
+   "gamme": "AZUR",
+   "coloris_commercial": "unique (chêne naturel)",
+   "produits_ids": [
+    "3178",
+    "3179",
+    "3180",
+    "3181",
+    "3182",
+    "3421",
+    "3433"
+   ],
+   "collections_flux": [
+    "AZUR"
+   ],
+   "teinte_client": "Bois clair",
+   "teinte_detaillee": "chêne naturel clair type sonoma, veinage marqué, beige légèrement chaud",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "finition": "décor bois (veinage chêne imprimé visible)",
+   "style": [
+    "naturel",
+    "classique",
+    "cocooning"
+   ],
+   "hex_approx": "#C4A383",
+   "image_representative": "https://www.sauthon.com/43529-large_default/trio-lit-120x60-commode-armoire-azur.jpg",
+   "confiance": "moyenne",
+   "remarques": "Tout le mobilier est entièrement en bois, sans façade colorée (lits à tête arrondie, commode 2 portes, armoire avec niche). Un seul coloris est visible sur les 7 photos. Le chêne est pâle sur les photos des lits mais paraît plus doré sur celle de la commode au soleil : la teinte est à la limite du bois doré/miel, un peu plus claire et plus neutre que Cannelle."
+  },
+  {
+   "gamme": "CANNELLE",
+   "coloris_commercial": "unique (chêne doré)",
+   "produits_ids": [
+    "3202",
+    "3203",
+    "3205",
+    "3422",
+    "3428",
+    "3557"
+   ],
+   "collections_flux": [
+    "CANNELLE"
+   ],
+   "teinte_client": "Bois doré / miel",
+   "teinte_detaillee": "chêne naturel doré, chaud, teinte moyenne, veinage fin et droit",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "finition": "décor bois",
+   "style": [
+    "naturel",
+    "scandinave",
+    "épuré"
+   ],
+   "hex_approx": "#B98D68",
+   "image_representative": "https://www.sauthon.com/52534-large_default/trio-lit-120x60-commode-armoire-cannelle.jpg",
+   "confiance": "moyenne",
+   "remarques": "Les pièces sont entièrement en bois, avec le même modèle que Vanille mais sans façade blanche. Le chêne est un peu plus foncé et plus chaud que celui d'Azur, et l'armoire paraît nettement miel. La teinte reste proche de la limite avec le bois clair, et l'ambiance chaude des photos (papier peint orangé, soleil) peut l'accentuer. La commode seule n'est pas dans le flux, elle n'apparaît que dans les duos et le trio."
+  },
+  {
+   "gamme": "VANILLE",
+   "coloris_commercial": "unique (blanc vanille & chêne)",
+   "produits_ids": [
+    "3209",
+    "3210",
+    "3212",
+    "3423",
+    "3429",
+    "3558"
+   ],
+   "collections_flux": [
+    "VANILLE"
+   ],
+   "teinte_client": "Blanc",
+   "teinte_detaillee": "blanc cassé / vanille (portes d'armoire, façades de commode, barreaux du lit) associé à un chêne naturel doré",
+   "teinte_secondaire": "chêne naturel doré (structure, panneaux du lit, tiroir, chants)",
+   "couleur_accent": null,
+   "finition": "décor bois + façades unies blanc cassé",
+   "style": [
+    "scandinave",
+    "doux",
+    "bicolore"
+   ],
+   "hex_approx": "#EDE6DC",
+   "image_representative": "https://www.sauthon.com/52536-large_default/trio-lit-120x60-commode-armoire-vanille.jpg",
+   "confiance": "moyenne",
+   "remarques": "C'est la version bicolore de Cannelle, avec le même chêne doré. Le blanc domine sur l'armoire et les façades de commode. Sur le lit seul, le bois domine (grands panneaux, tiroir) et le blanc se limite aux barreaux et aux rails. L'équilibre est donc assez partagé : Vanille doit aussi remonter pour « Bois doré / miel » via la teinte secondaire. La commode seule n'est pas dans le flux."
+  },
+  {
+   "gamme": "NATURE",
+   "coloris_commercial": "unique (blanc & bois clair)",
+   "produits_ids": [
+    "3216",
+    "3217",
+    "3219",
+    "3420",
+    "3427",
+    "3556"
+   ],
+   "collections_flux": [
+    "NATURE"
+   ],
+   "teinte_client": "Blanc",
+   "teinte_detaillee": "blanc pur (portes d'armoire, façades de commode, barreaux) associé à un bois très clair de type hêtre ou chêne blanchi, légèrement rosé",
+   "teinte_secondaire": "bois clair pâle (hêtre/chêne blanchi) : panneaux du lit, structure, pieds, baguettes verticales sur l'armoire et la commode",
+   "couleur_accent": null,
+   "finition": "décor bois clair + façades unies blanches",
+   "style": [
+    "scandinave",
+    "moderne",
+    "lumineux",
+    "bicolore"
+   ],
+   "hex_approx": "#F1EEEA",
+   "image_representative": "https://www.sauthon.com/52531-large_default/trio-lit-120x60-commode-armoire-nature.jpg",
+   "confiance": "moyenne",
+   "remarques": "Blanc plus pur et bois nettement plus pâle que Vanille et Cannelle. Le bois fait partie des plus clairs de ces gammes, presque blanchi. Sur les lits seuls, les panneaux en bois clair dominent et le blanc se limite aux barreaux : Nature doit aussi remonter pour « Bois clair ». La commode seule n'est pas dans le flux."
+  },
+  {
+   "gamme": "MELINEE",
+   "coloris_commercial": "unique (crème & chêne clair)",
+   "produits_ids": [
+    "3639",
+    "3640",
+    "3642",
+    "3662",
+    "3663"
+   ],
+   "collections_flux": [
+    "Mélinée"
+   ],
+   "teinte_client": "Blanc",
+   "teinte_detaillee": "crème / lin sablé (façades d'armoire et de commode, panneaux du lit 140x70) associé à un chêne clair légèrement grisé",
+   "teinte_secondaire": "chêne clair grisé (structure, pieds compas, baguette centrale de l'armoire, lit 120x60 transformable)",
+   "couleur_accent": null,
+   "finition": "décor chêne + façades unies crème",
+   "style": [
+    "rétro / années 70",
+    "scandinave",
+    "doux"
+   ],
+   "hex_approx": "#E4D8C4",
+   "image_representative": "https://www.sauthon.com/52548-large_default/trio-lit-140x70cm-commode-armoire-melinee.jpg",
+   "confiance": "moyenne",
+   "remarques": "Attention, le titre et la photo ne concordent pas selon le modèle de lit. Le lit 120x60 transformable (3639) est entièrement en chêne clair grisé, sans façade crème, avec un tiroir. Le trio qui l'inclut (3662) mélange donc un lit tout bois avec une commode et une armoire crème. Le lit évolutif 140x70 (3640), l'armoire (3642) et le trio 140 (3663) sont crème et chêne, avec des pieds compas. La couleur est un crème beige-sable, et non un blanc pur. La commode seule n'est pas dans le flux."
+  },
+  {
+   "gamme": "BASIC",
+   "coloris_commercial": "Blanc (bouton boule blanc)",
+   "produits_ids": [
+    "3026"
+   ],
+   "collections_flux": [
+    "BASIC"
+   ],
+   "teinte_client": "Blanc",
+   "teinte_detaillee": "blanc pur, boutons boule blancs",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "finition": null,
+   "style": [
+    "classique",
+    "épuré"
+   ],
+   "hex_approx": "#f2f2f2",
+   "image_representative": "https://www.sauthon.com/50383-large_default/product.jpg",
+   "confiance": "haute",
+   "remarques": "Seule l'armoire existe dans le flux avec les boutons boule blancs. Aucun lit combiné n'est présent dans cette version."
+  },
+  {
+   "gamme": "BASIC",
+   "coloris_commercial": "Rose (boutons cœur)",
+   "produits_ids": [
+    "3020",
+    "3027"
+   ],
+   "collections_flux": [
+    "BASIC"
+   ],
+   "teinte_client": "Blanc",
+   "teinte_detaillee": "blanc pur, boutons en forme de cœur rose pâle",
+   "teinte_secondaire": null,
+   "couleur_accent": "rose",
+   "finition": null,
+   "style": [
+    "classique",
+    "épuré",
+    "doux"
+   ],
+   "hex_approx": "#f2f2f2",
+   "image_representative": "https://www.sauthon.com/50352-large_default/product.jpg",
+   "confiance": "haute",
+   "remarques": "Le meuble est entièrement blanc. 'Rose' ne désigne que les boutons de porte en forme de cœur, un accent très discret."
+  },
+  {
+   "gamme": "BASIC",
+   "coloris_commercial": "Gris (boutons étoile)",
+   "produits_ids": [
+    "3021",
+    "3028"
+   ],
+   "collections_flux": [
+    "BASIC"
+   ],
+   "teinte_client": "Blanc",
+   "teinte_detaillee": "blanc pur, boutons en forme d'étoile gris clair",
+   "teinte_secondaire": null,
+   "couleur_accent": "gris",
+   "finition": null,
+   "style": [
+    "classique",
+    "épuré"
+   ],
+   "hex_approx": "#f2f2f2",
+   "image_representative": "https://www.sauthon.com/50356-large_default/product.jpg",
+   "confiance": "haute",
+   "remarques": "Le meuble est entièrement blanc. 'Gris' ne désigne que les boutons étoile gris clair, un accent discret. Le titre 3021 écrit 'Grise' et le titre 3028 écrit 'Gris'."
+  },
+  {
+   "gamme": "FIRST",
+   "coloris_commercial": "Blanc",
+   "produits_ids": [
+    "3031",
+    "3125",
+    "3126",
+    "3459"
+   ],
+   "collections_flux": [
+    "FIRST"
+   ],
+   "teinte_client": "Blanc",
+   "teinte_detaillee": "blanc pur, avec des chants blancs également",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "finition": null,
+   "style": [
+    "minimaliste",
+    "scandinave",
+    "épuré"
+   ],
+   "hex_approx": "#f2f2f2",
+   "image_representative": "https://www.sauthon.com/42146-large_default/product.jpg",
+   "confiance": "haute",
+   "remarques": "L'image du DUO FIRST BLANC (3459) est strictement identique, au fichier près (même md5), à celle du DUO BLANC BOIS (3460). Elle montre la version à chants bois, donc la photo de 3459 est fausse. Le lit tout barreaux 3031 et le lit à panneaux 3125 sont deux modèles différents, tous deux blancs. L'armoire ouverte n'existe dans le flux qu'en Blanc Bois."
+  },
+  {
+   "gamme": "FIRST",
+   "coloris_commercial": "Blanc Bois",
+   "produits_ids": [
+    "3127",
+    "3128",
+    "3460"
+   ],
+   "collections_flux": [
+    "FIRST"
+   ],
+   "teinte_client": "Blanc",
+   "teinte_detaillee": "façades et panneaux blanc pur, chants (tranches) bois clair effet contreplaqué/bouleau",
+   "teinte_secondaire": "Bois clair (chants effet contreplaqué)",
+   "couleur_accent": null,
+   "finition": null,
+   "style": [
+    "scandinave",
+    "minimaliste",
+    "naturel"
+   ],
+   "hex_approx": "#f0efec",
+   "image_representative": "https://www.sauthon.com/43750-large_default/duo-lit-chambre-transformable-armoire-first-blanc-bois.jpg",
+   "confiance": "haute",
+   "remarques": "Le blanc domine largement : seuls les chants visibles des panneaux sont en bois clair. La différence avec la version Blanc est subtile sur photo."
+  },
+  {
+   "gamme": "FIRST",
+   "coloris_commercial": "Vernis naturel",
+   "produits_ids": [
+    "3032"
+   ],
+   "collections_flux": [
+    "FIRST"
+   ],
+   "teinte_client": "Bois clair",
+   "teinte_detaillee": "hêtre/pin naturel verni, bois clair légèrement chaud",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "finition": "bois verni",
+   "style": [
+    "naturel",
+    "scandinave",
+    "simple"
+   ],
+   "hex_approx": "#c9a67c",
+   "image_representative": "https://www.sauthon.com/44843-large_default/product.jpg",
+   "confiance": "haute",
+   "remarques": "Seul le lit 120x60 tout barreaux existe dans cette teinte. C'est un bois pâle légèrement chaud, qui reste clair et n'est pas un miel soutenu."
+  },
+  {
+   "gamme": "JOY NATUREL",
+   "coloris_commercial": "Naturel (blanc et pieds bois)",
+   "produits_ids": [
+    "3114",
+    "3115",
+    "3116",
+    "3118",
+    "3445",
+    "3446",
+    "3455"
+   ],
+   "collections_flux": [
+    "JOY NATUREL"
+   ],
+   "teinte_client": "Blanc",
+   "teinte_detaillee": "blanc pur, avec pieds compas et poignées en hêtre naturel clair",
+   "teinte_secondaire": "Bois clair (pieds et poignées hêtre naturel)",
+   "couleur_accent": null,
+   "finition": null,
+   "style": [
+    "scandinave",
+    "épuré"
+   ],
+   "hex_approx": "#f2f2f2",
+   "image_representative": "https://www.sauthon.com/44004-large_default/trio-lit-120x60-commode-armoire-joy-naturel.jpg",
+   "confiance": "haute",
+   "remarques": "Le nom 'Naturel' désigne seulement les pieds et les poignées en bois naturel : le meuble lui-même est blanc. La gamme n'a qu'un seul coloris."
+  },
+  {
+   "gamme": "MOKKA",
+   "coloris_commercial": "Décor chêne Mokka",
+   "produits_ids": [
+    "3645",
+    "3647",
+    "3648",
+    "3664",
+    "3946",
+    "3948",
+    "3949"
+   ],
+   "collections_flux": [
+    "MOKKA",
+    "Mokka"
+   ],
+   "teinte_client": "Bois foncé",
+   "teinte_detaillee": "chêne brun moyen-foncé légèrement grisé (taupe/café), pieds bois brun",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "finition": "décor bois",
+   "style": [
+    "vintage",
+    "mid-century",
+    "naturel"
+   ],
+   "hex_approx": "#86694d",
+   "image_representative": "https://www.sauthon.com/52550-large_default/trio-lit-140x70cm-commode-armoire-mokka.jpg",
+   "confiance": "moyenne",
+   "remarques": "Teinte à la limite entre un bois moyen et un bois foncé. Le meuble est nettement plus sombre et plus brun que le parquet chêne clair des photos, mais plus clair qu'un noyer. Il tire sur le froid (taupe) et non sur le doré/miel. Avec un fort éclairage (armoire 3647), il paraît plus clair. La gamme n'a qu'un seul coloris. La collection est écrite de deux façons dans le flux (Mokka / MOKKA)."
+  }
+ ],
+ "final": [
+  {
+   "gamme": "ARCHE",
+   "coloris_commercial": "Chêne sépia",
+   "produits_ids": [
+    "3929",
+    "3933",
+    "3937",
+    "3941"
+   ],
+   "collections_flux": [
+    "ARCHE"
+   ],
+   "teinte_client": "Bois clair",
+   "teinte_detaillee": "chêne clair pâle, beige légèrement grisé ; tête de lit à tasseaux dans le même chêne",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "finition": "décor bois",
+   "hex_approx": "#D9C8B0",
+   "image_representative": "https://www.sauthon.com/50193-large_default/product.jpg",
+   "style": [
+    "scandinave",
+    "bohème",
+    "formes arrondies"
+   ],
+   "confiance": "haute",
+   "remarques": "Version 100 % bois : structure et tête de lit en arche dans le même chêne sépia. Sur les photos, c'est un bois pâle peu saturé (#DED0BC mesuré sous éclairage vif), plus clair et plus froid que le chêne de Nova. Titres corrects pour ces 4 produits.",
+   "couleurs": [
+    "clair"
+   ]
+  },
+  {
+   "gamme": "ARCHE",
+   "coloris_commercial": "Caramel",
+   "produits_ids": [
+    "3930",
+    "3934",
+    "3938",
+    "3942"
+   ],
+   "collections_flux": [
+    "ARCHE"
+   ],
+   "teinte_client": "Bois clair",
+   "teinte_detaillee": "structure chêne sépia clair, tête de lit / panneau en arche caramel (ocre orangé)",
+   "teinte_secondaire": "Couleur (panneau arche caramel)",
+   "couleur_accent": "caramel/ocre",
+   "finition": "décor bois",
+   "hex_approx": "#D9C8B0",
+   "image_representative": "https://www.sauthon.com/50203-large_default/product.jpg",
+   "style": [
+    "scandinave",
+    "bohème",
+    "formes arrondies"
+   ],
+   "confiance": "haute",
+   "remarques": "Pastille de l'accent caramel ≈ #D49A62. Titres faux : le bureau 3938 et le lit junior 3942 sont intitulés « décor bois chêne sépia » sans mention de couleur, mais leurs photos montrent bien l'arche caramel (tuiles 9 et 13). [corrigé: teinte_secondaire « caramel (panneau arche) » → « Couleur (panneau arche caramel) »]",
+   "couleurs": [
+    "clair",
+    "caramel"
+   ]
+  },
+  {
+   "gamme": "ARCHE",
+   "coloris_commercial": "Sauge",
+   "produits_ids": [
+    "3931",
+    "3935",
+    "3939",
+    "3943"
+   ],
+   "collections_flux": [
+    "ARCHE"
+   ],
+   "teinte_client": "Bois clair",
+   "teinte_detaillee": "structure chêne sépia clair, tête de lit / panneau en arche vert sauge doux",
+   "teinte_secondaire": "Couleur (panneau arche vert sauge)",
+   "couleur_accent": "sauge/vert",
+   "finition": "décor bois",
+   "hex_approx": "#D9C8B0",
+   "image_representative": "https://www.sauthon.com/50210-large_default/product.jpg",
+   "style": [
+    "scandinave",
+    "bohème",
+    "formes arrondies"
+   ],
+   "confiance": "haute",
+   "remarques": "Pastille de l'accent sauge ≈ #B3C4B6. Titres faux : le bureau 3939 et le lit junior 3943 sont intitulés « décor bois chêne sépia » alors que leurs photos montrent l'arche sauge (tuiles 10 et 14). [corrigé: teinte_secondaire « vert sauge (panneau arche) » → « Couleur (panneau arche vert sauge) »]",
+   "couleurs": [
+    "clair",
+    "sauge"
+   ]
+  },
+  {
+   "gamme": "ARCHE",
+   "coloris_commercial": "Terracotta",
+   "produits_ids": [
+    "3932",
+    "3936",
+    "3940",
+    "3944"
+   ],
+   "collections_flux": [
+    "ARCHE"
+   ],
+   "teinte_client": "Bois clair",
+   "teinte_detaillee": "structure chêne sépia clair, tête de lit / panneau en arche terracotta rosé (vieux rose terreux)",
+   "teinte_secondaire": "Couleur (panneau arche terracotta rosé)",
+   "couleur_accent": "terracotta",
+   "finition": "décor bois",
+   "hex_approx": "#D9C8B0",
+   "image_representative": "https://www.sauthon.com/50217-large_default/product.jpg",
+   "style": [
+    "scandinave",
+    "bohème",
+    "formes arrondies"
+   ],
+   "confiance": "haute",
+   "remarques": "Pastille de l'accent terracotta ≈ #C98B79. Sur les photos, ce terracotta tire nettement vers le vieux rose, un parent pourrait le ranger dans « rose ». Titre faux pour le lit junior 3944 (« chêne sépia », photo terracotta, tuile 15). Le bureau 3940 est bien nommé « Arche terracotta ». [corrigé: teinte_secondaire « terracotta rosé (panneau arche) » → « Couleur (panneau arche terracotta rosé) »]",
+   "couleurs": [
+    "clair",
+    "terracotta"
+   ]
+  },
+  {
+   "gamme": "BOREALE",
+   "coloris_commercial": "Gris Volcan",
+   "produits_ids": [
+    "2570",
+    "2572",
+    "2574"
+   ],
+   "collections_flux": [
+    "BOREALE GRIS VOLCAN"
+   ],
+   "teinte_client": "Gris",
+   "teinte_detaillee": "panneaux gris anthracite mat, lisses, chants et pieds compas en bois clair naturel",
+   "teinte_secondaire": "Bois clair (pieds compas, lisses, plateau)",
+   "couleur_accent": "gris",
+   "finition": null,
+   "hex_approx": "#43413F",
+   "image_representative": "https://www.sauthon.com/39643-large_default/product.jpg",
+   "style": [
+    "scandinave",
+    "vintage / pieds compas"
+   ],
+   "confiance": "haute",
+   "remarques": "Le gris anthracite domine sur le lit bébé et l'armoire. Exception : sur le lit junior 2574, la tête et le pied sont en chêne naturel et seul le longeron est gris, donc le bois y domine. Coloris sans commode ni duo/trio dans le flux. [corrigé: teinte_secondaire « bois clair naturel (pieds compas, lisses, plateau) » → « Bois clair (pieds compas, lisses, plateau) »]",
+   "couleurs": [
+    "gris",
+    "clair"
+   ]
+  },
+  {
+   "gamme": "BOREALE",
+   "coloris_commercial": "Corail",
+   "produits_ids": [
+    "2577",
+    "2579"
+   ],
+   "collections_flux": [
+    "BOREALE CORAIL"
+   ],
+   "teinte_client": "Couleur",
+   "teinte_detaillee": "panneaux et barreaux corail vif (orangé rosé), lisses et pieds compas en chêne clair grisé",
+   "teinte_secondaire": "Bois clair (lisses et pieds compas, chêne légèrement grisé)",
+   "couleur_accent": "corail",
+   "finition": null,
+   "hex_approx": "#D8705A",
+   "image_representative": "https://www.sauthon.com/39689-large_default/product.jpg",
+   "style": [
+    "scandinave",
+    "vintage / pieds compas",
+    "coloré"
+   ],
+   "confiance": "haute",
+   "remarques": "Les deux visuels sont des rendus 3D sur fond blanc, sans photo d'ambiance. Seuls l'armoire et le lit bébé figurent dans le flux : pas de lit junior, de commode ni de duo/trio en corail. [corrigé: teinte_secondaire « bois clair (chêne légèrement grisé sur les rendus 3D) » → « Bois clair (lisses et pieds compas, chêne légèrement grisé) »]",
+   "couleurs": [
+    "corail",
+    "clair"
+   ]
+  },
+  {
+   "gamme": "BOREALE",
+   "coloris_commercial": "Bleu nuit",
+   "produits_ids": [
+    "2587",
+    "2589",
+    "2592",
+    "3515",
+    "3516"
+   ],
+   "collections_flux": [
+    "BOREALE BLEU NUIT"
+   ],
+   "teinte_client": "Couleur",
+   "teinte_detaillee": "panneaux, barreaux et façades bleu nuit (bleu pétrole profond), lisses, plateau et pieds compas en bois clair naturel",
+   "teinte_secondaire": "Bois clair (pieds compas, lisses, plateau)",
+   "couleur_accent": "bleu nuit",
+   "finition": null,
+   "hex_approx": "#2B4763",
+   "image_representative": "https://www.sauthon.com/52264-large_default/duo-lit-140x70-commode-boreale-bleu-nuit.jpg",
+   "style": [
+    "scandinave",
+    "vintage / pieds compas",
+    "coloré"
+   ],
+   "confiance": "haute",
+   "remarques": "Le bleu nuit domine sur le lit bébé, l'armoire et la commode (duo/trio). Sur le lit junior 2589 (rendu 3D), la tête et le pied sont en chêne clair grisé et seul le longeron est bleu, donc le bois y domine. [corrigé: teinte_secondaire « bois clair naturel (pieds compas, lisses, plateau) » → « Bois clair (pieds compas, lisses, plateau) »]",
+   "couleurs": [
+    "bleu",
+    "clair"
+   ]
+  },
+  {
+   "gamme": "NOVA",
+   "coloris_commercial": "Gris Volcan",
+   "produits_ids": [
+    "2286",
+    "2348",
+    "2352",
+    "2356",
+    "2361",
+    "2365",
+    "2369",
+    "3145",
+    "3167"
+   ],
+   "collections_flux": [
+    "Nova"
+   ],
+   "teinte_client": "Bois clair",
+   "teinte_detaillee": "chêne naturel clair légèrement doré (plus grisé sur les rendus 3D), barreaux, tiroir de commode et bande centrale d'armoire gris anthracite",
+   "teinte_secondaire": "Gris (barreaux, tiroir de commode, bande d'armoire gris anthracite)",
+   "couleur_accent": "gris",
+   "finition": null,
+   "hex_approx": "#CFB08C",
+   "image_representative": "https://www.sauthon.com/38448-large_default/product.jpg",
+   "style": [
+    "scandinave",
+    "contemporain"
+   ],
+   "confiance": "moyenne",
+   "remarques": "Pastille de l'accent gris ≈ #3E3C3A. Le chêne de Nova est plus chaud et plus soutenu que le sépia d'Arche, à la limite de « Bois doré / miel », mais il reste perçu comme un bois clair naturel. Sur le rendu 3D du lit 2365, les barreaux paraissent gris ardoise un peu verdâtre : c'est bien le Gris Volcan, rendu différemment. [corrigé: teinte_secondaire « gris anthracite (barreaux, tiroir, bande d'armoire) » → « Gris (barreaux, tiroir de commode, bande d'armoire gris anthracite) »]",
+   "couleurs": [
+    "clair",
+    "gris"
+   ]
+  },
+  {
+   "gamme": "NOVA",
+   "coloris_commercial": "Blanc Lin",
+   "produits_ids": [
+    "2287",
+    "2349",
+    "2353",
+    "2357",
+    "2362",
+    "2366",
+    "2370",
+    "3146",
+    "3168"
+   ],
+   "collections_flux": [
+    "Nova"
+   ],
+   "teinte_client": "Bois clair",
+   "teinte_detaillee": "chêne naturel clair légèrement doré, barreaux, tiroir de commode et bande centrale d'armoire blanc lin (blanc cassé)",
+   "teinte_secondaire": "Blanc (barreaux, tiroir de commode, bande d'armoire blanc lin)",
+   "couleur_accent": null,
+   "finition": null,
+   "hex_approx": "#CFB08C",
+   "image_representative": "https://www.sauthon.com/38453-large_default/product.jpg",
+   "style": [
+    "scandinave",
+    "contemporain",
+    "doux / lumineux"
+   ],
+   "confiance": "moyenne",
+   "remarques": "Le bois domine malgré le nom « Blanc Lin » : le blanc ne concerne que les barreaux et les détails. Le bois est le même chêne clair doré que pour Gris Volcan (à la limite de « Bois doré / miel »). [corrigé: teinte_secondaire « blanc lin (barreaux, tiroir, bande d'armoire) » → « Blanc (barreaux, tiroir de commode, bande d'armoire blanc lin) »]",
+   "couleurs": [
+    "clair",
+    "blanc"
+   ]
+  },
+  {
+   "gamme": "NOVA",
+   "coloris_commercial": "Argile Douce",
+   "produits_ids": [
+    "2368"
+   ],
+   "collections_flux": [
+    "Nova"
+   ],
+   "teinte_client": "Bois clair",
+   "teinte_detaillee": "chêne naturel clair légèrement doré, tiroir de commode bleu-gris poudré",
+   "teinte_secondaire": "Couleur (tiroir de commode bleu-gris poudré)",
+   "couleur_accent": "bleu clair",
+   "finition": null,
+   "hex_approx": "#CFB08C",
+   "image_representative": "https://www.sauthon.com/38839-large_default/product.jpg",
+   "style": [
+    "scandinave",
+    "contemporain"
+   ],
+   "confiance": "basse",
+   "remarques": "Nom trompeur : « Argile douce » évoque un ton terre ou beige rosé, mais la photo montre un tiroir bleu-gris poudré (≈ #728D99, entre bleu clair et gris). Seule la commode 2368 existe dans ce coloris : il manque le lit, l'armoire et les duo/trio. Coloris à vérifier auprès de Sauthon. [corrigé: teinte_secondaire « bleu-gris poudré (tiroir) » → « Couleur (tiroir de commode bleu-gris poudré) »]",
+   "couleurs": [
+    "clair",
+    "bleu"
+   ]
+  },
+  {
+   "gamme": "MILK",
+   "coloris_commercial": "Rose",
+   "produits_ids": [
+    "701",
+    "722"
+   ],
+   "collections_flux": [
+    "Milk"
+   ],
+   "teinte_client": "Blanc",
+   "teinte_detaillee": "blanc pur (montants, plateau, cadre), panneaux latéraux en bois clair blanchi (acacia/chêne pâle), barreaux et façade de tiroir rose pâle",
+   "teinte_secondaire": "Bois clair (panneaux latéraux en bois blanchi)",
+   "couleur_accent": "rose",
+   "finition": null,
+   "hex_approx": "#F4F2F1",
+   "image_representative": "https://www.sauthon.com/35506-large_default/lit-bebe-120x60-milk-rose.jpg",
+   "style": [
+    "classique doux",
+    "romantique",
+    "formes galbées"
+   ],
+   "confiance": "haute",
+   "remarques": "Pastille de l'accent rose ≈ #E8CFDC (rose poudré très pâle). Pastille du bois ≈ #CDBBAE. Seul le coloris Rose figure dans le flux, avec deux produits en détourage sur fond blanc (lit bébé et chevet), sans photo d'ambiance. [corrigé: teinte_secondaire « bois clair blanchi (panneaux latéraux) » → « Bois clair (panneaux latéraux en bois blanchi) »]",
+   "couleurs": [
+    "blanc",
+    "rose",
+    "clair"
+   ]
+  },
+  {
+   "gamme": "LOFT",
+   "coloris_commercial": "Blanc",
+   "produits_ids": [
+    "1301",
+    "2130"
+   ],
+   "collections_flux": [
+    "LOFTBLANC"
+   ],
+   "teinte_client": "Blanc",
+   "teinte_detaillee": "blanc pur mat",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "finition": null,
+   "hex_approx": "#F2F1EF",
+   "image_representative": "https://www.sauthon.com/36169-large_default/armoire-2-portes-avec-montants-loft-blanc.jpg",
+   "style": [
+    "contemporain",
+    "épuré"
+   ],
+   "confiance": "haute",
+   "remarques": "Tout est blanc (armoire et bibliothèque échelle). Le lit bébé Loft blanc apparaît dans l'ambiance de l'armoire mais n'est pas dans le flux.",
+   "couleurs": [
+    "blanc"
+   ]
+  },
+  {
+   "gamme": "LOFT",
+   "coloris_commercial": "Bois",
+   "produits_ids": [
+    "1307"
+   ],
+   "collections_flux": [
+    "LOFTBOIS"
+   ],
+   "teinte_client": "Gris",
+   "teinte_detaillee": "bois grisé et vieilli, gris-beige type bois flotté (portes), sur caisson et montants blancs",
+   "teinte_secondaire": "Blanc (caisson, montants)",
+   "couleur_accent": null,
+   "finition": null,
+   "hex_approx": "#B5AC9C",
+   "image_representative": "https://www.sauthon.com/36201-large_default/armoire-2-portes-loft-bois.jpg",
+   "style": [
+    "contemporain",
+    "nature / bord de mer"
+   ],
+   "confiance": "moyenne",
+   "remarques": "Nom trompeur : « Loft Bois » ne désigne pas un bois chaud, mais un bois grisé/cérusé gris-beige (≈ #B5AC9C, faible saturation). On le range donc dans Gris, à la limite de « Bois clair ». Seule l'armoire est dans le flux. Un lit à panneaux dans ce bois grisé apparaît sur la photo d'ambiance mais n'est pas référencé.",
+   "couleurs": [
+    "gris",
+    "blanc"
+   ]
+  },
+  {
+   "gamme": "PALOMA",
+   "coloris_commercial": "Paloma (blanc & chêne)",
+   "produits_ids": [
+    "3621",
+    "3622",
+    "3623",
+    "3624",
+    "3627",
+    "3628",
+    "3656",
+    "3659",
+    "3660",
+    "3661",
+    "3668",
+    "3674",
+    "3675"
+   ],
+   "collections_flux": [
+    "Paloma"
+   ],
+   "teinte_client": "Blanc",
+   "teinte_detaillee": "blanc pur avec détails en chêne clair naturel légèrement grisé (tiroir de lit, pieds compas, bande centrale d'armoire, chants)",
+   "teinte_secondaire": "Bois clair (chêne clair : tiroirs, pieds, bande verticale de l'armoire)",
+   "couleur_accent": null,
+   "finition": null,
+   "hex_approx": "#F2F0EC",
+   "image_representative": "https://www.sauthon.com/44547-large_default/lit-bebe-evolutif-140x70cm-paloma.jpg",
+   "style": [
+    "scandinave",
+    "moderne",
+    "pieds compas"
+   ],
+   "confiance": "haute",
+   "remarques": "Les titres ne précisent pas la couleur (juste « Paloma ») : visuellement c'est la version blanc + chêne clair. Exception partielle : le lit combiné évolutif 140x70 (3623) a une structure (côtés, socle) en chêne clair et des barreaux et façades blancs, donc un rendu plus équilibré bois/blanc que le reste de la gamme. Il reste rattaché à ce coloris.",
+   "couleurs": [
+    "blanc",
+    "clair"
+   ]
+  },
+  {
+   "gamme": "PALOMA",
+   "coloris_commercial": "Paloma Bois",
+   "produits_ids": [
+    "3633",
+    "3634",
+    "3636",
+    "3665",
+    "3667",
+    "4154"
+   ],
+   "collections_flux": [
+    "Paloma Bois"
+   ],
+   "teinte_client": "Bois clair",
+   "teinte_detaillee": "chêne clair naturel légèrement grisé/greige (ton froid), barreaux de lit crème très pâles",
+   "teinte_secondaire": "Blanc (barreaux du lit crème très pâle)",
+   "couleur_accent": null,
+   "finition": null,
+   "hex_approx": "#C8B69E",
+   "image_representative": "https://www.sauthon.com/44604-large_default/lit-bebe-evolutif-140x70cm-paloma-bois.jpg",
+   "style": [
+    "scandinave",
+    "naturel",
+    "pieds compas"
+   ],
+   "confiance": "haute",
+   "remarques": "Tout-bois, contrairement à Paloma (blanc + chêne). Le chêne est plus pâle et plus grisé que celui de Tokyo ou My Love. Il n'y a pas de combiné ni de meuble à langer Paloma Bois dans le flux : seulement les lits 120x60 et 140x70, l'armoire et les trios (la commode apparaît sur les photos des trios). [corrigé: teinte_secondaire « crème / blanc cassé (barreaux du lit) » → « Blanc (barreaux du lit crème très pâle) »]",
+   "couleurs": [
+    "clair",
+    "beige"
+   ]
+  },
+  {
+   "gamme": "TOKYO",
+   "coloris_commercial": "Tokyo Blanc",
+   "produits_ids": [
+    "3378",
+    "3379",
+    "3380",
+    "3383",
+    "3424",
+    "3430",
+    "3553"
+   ],
+   "collections_flux": [
+    "TOKYO"
+   ],
+   "teinte_client": "Bois clair",
+   "teinte_detaillee": "chêne naturel clair au ton chaud (légèrement rosé/miel), porte coulissante blanche",
+   "teinte_secondaire": "Blanc (porte de commode, petite porte d'armoire)",
+   "couleur_accent": null,
+   "finition": null,
+   "hex_approx": "#D4B08C",
+   "image_representative": "https://www.sauthon.com/52538-large_default/trio-lit-120x60-commode-armoire-tokyo-blanc.jpg",
+   "style": [
+    "japandi",
+    "naturel",
+    "claustra / lames verticales"
+   ],
+   "confiance": "haute",
+   "remarques": "Les lits 3378 (120x60) et 3379 (140x70 type Montessori) sont entièrement en chêne, sans porte colorée, et vont avec les 3 coloris : ils sont donc rattachés aux trois. Le titre de l'armoire 3383 ne précise pas de couleur, mais la photo montre une petite porte blanche, d'où son rattachement à Tokyo Blanc. Le chêne est clair mais plus chaud que Paloma Bois ; il reste à la limite de « doré ».",
+   "couleurs": [
+    "clair",
+    "blanc"
+   ]
+  },
+  {
+   "gamme": "TOKYO",
+   "coloris_commercial": "Tokyo Terracotta",
+   "produits_ids": [
+    "3378",
+    "3379",
+    "3381",
+    "3384",
+    "3425",
+    "3431",
+    "3554"
+   ],
+   "collections_flux": [
+    "TOKYO"
+   ],
+   "teinte_client": "Bois clair",
+   "teinte_detaillee": "chêne naturel clair au ton chaud, porte coulissante terracotta",
+   "teinte_secondaire": "Couleur (porte de commode et petite porte d'armoire terracotta)",
+   "couleur_accent": "terracotta",
+   "finition": null,
+   "hex_approx": "#D4B08C",
+   "image_representative": "https://www.sauthon.com/52540-large_default/trio-lit-120x60-commode-armoire-tokyo-terracotta.jpg",
+   "style": [
+    "japandi",
+    "naturel",
+    "claustra / lames verticales"
+   ],
+   "confiance": "haute",
+   "remarques": "Couleur de l'accent : environ #985B42, un terracotta brique rosé. L'accent ne concerne que la porte de la commode et la petite porte de l'armoire. Les lits 3378 et 3379 sont communs aux 3 coloris et entièrement en chêne. [corrigé: teinte_secondaire « null » → « Couleur (porte de commode et petite porte d'armoire terracotta) »]",
+   "couleurs": [
+    "clair",
+    "terracotta"
+   ]
+  },
+  {
+   "gamme": "TOKYO",
+   "coloris_commercial": "Tokyo Sauge",
+   "produits_ids": [
+    "3378",
+    "3379",
+    "3382",
+    "3385",
+    "3426",
+    "3432",
+    "3555"
+   ],
+   "collections_flux": [
+    "TOKYO"
+   ],
+   "teinte_client": "Bois clair",
+   "teinte_detaillee": "chêne naturel clair au ton chaud, porte coulissante vert sauge grisé",
+   "teinte_secondaire": "Couleur (porte de commode et petite porte d'armoire sauge)",
+   "couleur_accent": "sauge/vert",
+   "finition": null,
+   "hex_approx": "#D4B08C",
+   "image_representative": "https://www.sauthon.com/52542-large_default/trio-lit-120x60-commode-armoire-tokyo-sauge.jpg",
+   "style": [
+    "japandi",
+    "naturel",
+    "claustra / lames verticales"
+   ],
+   "confiance": "haute",
+   "remarques": "Couleur de l'accent : environ #848272, un sauge très grisé. Sur la photo de l'armoire 3385, la petite porte paraît plutôt bleu-vert pâle (effet de lumière) : c'est bien le même coloris sauge. Les lits 3378 et 3379 sont communs aux 3 coloris. [corrigé: teinte_secondaire « null » → « Couleur (porte de commode et petite porte d'armoire sauge) »]",
+   "couleurs": [
+    "clair",
+    "sauge"
+   ]
+  },
+  {
+   "gamme": "NAO",
+   "coloris_commercial": "Nao Bois (blanc & chêne gris)",
+   "produits_ids": [
+    "3045",
+    "3046",
+    "3049"
+   ],
+   "collections_flux": [
+    "NAO BOIS"
+   ],
+   "teinte_client": "Blanc",
+   "teinte_detaillee": "blanc pur avec éléments en décor bois gris (chêne grisé/silex) : dessus et fond du lit, caisson du combiné ; motifs d'étoiles gris",
+   "teinte_secondaire": "Gris (bois grisé type chêne silex)",
+   "couleur_accent": null,
+   "finition": null,
+   "hex_approx": "#F4F4F4",
+   "image_representative": "https://www.sauthon.com/41773-large_default/product.jpg",
+   "style": [
+    "classique",
+    "enfantin",
+    "motif étoiles"
+   ],
+   "confiance": "haute",
+   "remarques": "Le nom « Nao Bois » peut laisser croire à un meuble en bois, mais le blanc domine très largement. Le « bois » est un décor gris neutre (environ #908F8C), sans aucune teinte chaude. L'armoire est quasi entièrement blanche, avec des poignées étoiles grises.",
+   "couleurs": [
+    "blanc",
+    "gris"
+   ]
+  },
+  {
+   "gamme": "LEAF",
+   "coloris_commercial": "Leaf (blanc & chêne gris)",
+   "produits_ids": [
+    "3052",
+    "3053",
+    "3055",
+    "3056"
+   ],
+   "collections_flux": [
+    "LEAF"
+   ],
+   "teinte_client": "Blanc",
+   "teinte_detaillee": "blanc pur avec éléments en décor bois gris (chêne grisé/silex) : fond de lit, caisson du combiné, structure de la commode ; poignées feuilles grises",
+   "teinte_secondaire": "Gris (bois grisé type chêne silex)",
+   "couleur_accent": null,
+   "finition": null,
+   "hex_approx": "#F4F4F4",
+   "image_representative": "https://www.sauthon.com/43955-large_default/product.jpg",
+   "style": [
+    "classique",
+    "sobre",
+    "motif feuilles"
+   ],
+   "confiance": "haute",
+   "remarques": "Même construction que Nao Bois : blanc dominant et bois gris neutre (environ #959595). Seul le motif change (feuilles au lieu d'étoiles). Les titres ne donnent aucune couleur ; il n'y a qu'un seul coloris.",
+   "couleurs": [
+    "blanc",
+    "gris"
+   ]
+  },
+  {
+   "gamme": "MY LOVE",
+   "coloris_commercial": "Chêne vintage",
+   "produits_ids": [
+    "3920",
+    "3923",
+    "3924",
+    "3925"
+   ],
+   "collections_flux": [
+    "MY LOVE"
+   ],
+   "teinte_client": "Bois clair",
+   "teinte_detaillee": "chêne naturel clair légèrement doré (ton « vintage » jaune-miel doux), veinage marqué, pieds fuselés",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "finition": "décor bois",
+   "hex_approx": "#CDB38E",
+   "image_representative": "https://www.sauthon.com/50103-large_default/product.jpg",
+   "style": [
+    "vintage",
+    "rétro années 50-60",
+    "formes arrondies"
+   ],
+   "confiance": "moyenne",
+   "remarques": "Classement à la limite entre Bois clair et Bois doré / miel. Sur les 3 photos d'ambiance (3923, 3924, 3925), le chêne paraît clair naturel ; sur le packshot détouré du Little Big Bed (3920), il paraît nettement plus doré/jaune (environ #C0A376). L'armoire a des poignées dorées discrètes, mais pas de vraie couleur d'accent. Un seul coloris.",
+   "couleurs": [
+    "clair"
+   ]
+  },
+  {
+   "gamme": "ACCESS",
+   "coloris_commercial": "Bois",
+   "produits_ids": [
+    "2783",
+    "2784",
+    "2786",
+    "3139",
+    "3161",
+    "3437"
+   ],
+   "collections_flux": [
+    "ACCESS BOIS"
+   ],
+   "teinte_client": "Bois clair",
+   "teinte_detaillee": "chêne clair naturel, ton sable légèrement chaud, uniforme (barreaux, tiroir, façades et côtés tout en bois)",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "finition": "décor bois (chêne) avec barreaux bois naturel",
+   "hex_approx": "#C9A984",
+   "image_representative": "https://www.sauthon.com/52449-large_default/trio-lit-120x60-commode-armoire-access-bois.jpg",
+   "style": [
+    "scandinave",
+    "naturel",
+    "pieds compas"
+   ],
+   "confiance": "haute",
+   "remarques": "Tout bois, sans blanc. Le chêne est un peu moins doré que celui d'UP Chêne Doré, d'où « Bois clair ». L'URL de l'image du duo 3139 contient « access-bois-blanc », mais la photo montre bien la version tout bois, conforme au titre.",
+   "couleurs": [
+    "clair"
+   ]
+  },
+  {
+   "gamme": "ACCESS",
+   "coloris_commercial": "Bois Blanc",
+   "produits_ids": [
+    "2808",
+    "2809",
+    "2811",
+    "3138",
+    "3160",
+    "3434",
+    "4034"
+   ],
+   "collections_flux": [
+    "ACCESS BOIS BLANC"
+   ],
+   "teinte_client": "Blanc",
+   "teinte_detaillee": "blanc pur (barreaux, tiroir de lit, façades de commode et portes d'armoire) sur structure en chêne clair sable",
+   "teinte_secondaire": "Bois clair (chêne clair : côtés et têtes de lit, cadres de commode et d'armoire, pieds compas)",
+   "couleur_accent": null,
+   "finition": "blanc + décor bois (chêne)",
+   "hex_approx": "#F4F2EE",
+   "image_representative": "https://www.sauthon.com/52438-large_default/trio-lit-120x60-commode-armoire-access-bois-blanc.jpg",
+   "style": [
+    "scandinave",
+    "bicolore",
+    "pieds compas"
+   ],
+   "confiance": "moyenne",
+   "remarques": "Vrai bicolore, à peu près 50/50. Le blanc domine sur l'armoire et la commode. Sur le lit vu de côté, les grands panneaux en chêne clair se voient plus. Classé Blanc pour le distinguer de la version tout bois : l'afficher aussi pour « Bois clair » via la teinte secondaire. [corrigé: teinte_secondaire « chêne clair (côtés et têtes de lit, cadres de commode et d'armoire, pieds compas) » → « Bois clair (chêne clair : côtés et têtes de lit, cadres de commode et d'armoire, pieds compas) »] Contrôle : Blanc maintenu, avec la même règle que Nature, Vanille, Seventies Blanc et désormais Scandi Naturel (lit bois à barreaux blancs + commode et armoire à façades blanches).",
+   "couleurs": [
+    "blanc",
+    "clair"
+   ]
+  },
+  {
+   "gamme": "SCANDI",
+   "coloris_commercial": "Naturel",
+   "produits_ids": [
+    "3059",
+    "3061",
+    "3062",
+    "3063",
+    "3439",
+    "3440"
+   ],
+   "collections_flux": [
+    "SCANDI NATUREL"
+   ],
+   "teinte_client": "Blanc",
+   "teinte_detaillee": "blanc pur (barreaux, rails et pieds du lit, portes de commode et d'armoire) associé à un bois naturel très pâle beige rosé (type érable ou acacia blanchi)",
+   "teinte_secondaire": "Bois clair (bois très pâle beige rosé : panneaux du lit, caisson de commode, cadre d'armoire)",
+   "couleur_accent": null,
+   "finition": "décor bois + blanc",
+   "hex_approx": "#F2F1EE",
+   "image_representative": "https://www.sauthon.com/43581-large_default/trio-lit-120x60-commode-armoire-scandi-naturel.jpg",
+   "style": [
+    "scandinave",
+    "pieds compas",
+    "bicolore"
+   ],
+   "confiance": "moyenne",
+   "remarques": "Bicolore bois pâle et blanc. Sur le lit, les panneaux de bois dominent. Sur l'armoire, les portes blanches dominent. Poignées en triangle noir, sans effet sur la teinte. Il n'y a pas de lit combiné dans ce coloris. [corrigé: teinte_client « Bois clair » → « Blanc »] [corrigé: hex_approx « #D8C6B6 » → « #F2F1EE »] [corrigé: teinte_secondaire « blanc (barreaux, pieds compas, portes de commode et d'armoire) » → « Bois clair (bois très pâle beige rosé : panneaux du lit, caisson de commode, cadre d'armoire) »] [corrigé: teinte_detaillee « bois naturel très pâle, beige rosé (type érable ou acacia blanchi), associé à du blanc » → « blanc pur (barreaux, rails et pieds du lit, portes de commode et d'armoire) associé à un bois naturel très pâle beige rosé »] Harmonisation : même construction que Access Bois Blanc, Nature, Vanille et Seventies Blanc (lit à panneaux bois et barreaux blancs, commode et armoire à façades blanches), tous classés Blanc. Ici le bois est en plus très pâle (≈ #D1C0B1 mesuré) et l'armoire est presque entièrement blanche, donc le blanc domine la chambre. Scandi Gris reste en Gris : pas d'armoire blanche dans le flux et le gris béton contraste bien plus que ce bois pâle.",
+   "couleurs": [
+    "blanc",
+    "clair"
+   ]
+  },
+  {
+   "gamme": "SCANDI",
+   "coloris_commercial": "Gris",
+   "produits_ids": [
+    "3039",
+    "3040",
+    "3042",
+    "3442"
+   ],
+   "collections_flux": [
+    "SCANDI GRIS"
+   ],
+   "teinte_client": "Gris",
+   "teinte_detaillee": "bois grisé clair à moyen (gris béton ou chêne cendré veiné), associé à du blanc",
+   "teinte_secondaire": "Blanc (barreaux, pieds compas, portes de commode)",
+   "couleur_accent": null,
+   "finition": "décor bois grisé + blanc",
+   "hex_approx": "#A9A49C",
+   "image_representative": "https://www.sauthon.com/43597-large_default/duo-lit-120x60-commode-scandi-gris.jpg",
+   "style": [
+    "scandinave",
+    "pieds compas",
+    "bicolore"
+   ],
+   "confiance": "haute",
+   "remarques": "Pas d'armoire ni de lit 140x70 dans ce coloris dans le flux. Seul coloris Scandi avec un lit combiné (3040).",
+   "couleurs": [
+    "gris",
+    "blanc"
+   ]
+  },
+  {
+   "gamme": "UP",
+   "coloris_commercial": "Chêne Doré",
+   "produits_ids": [
+    "3134",
+    "3135",
+    "3136",
+    "3461",
+    "3462"
+   ],
+   "collections_flux": [
+    "UP CHENE DORE"
+   ],
+   "teinte_client": "Bois doré / miel",
+   "teinte_detaillee": "chêne doré chaud, moyen-clair, plus jaune et plus saturé que le chêne d'Access Bois",
+   "teinte_secondaire": "Blanc (barreaux, tiroir de lit)",
+   "couleur_accent": null,
+   "finition": "décor chêne",
+   "hex_approx": "#C29868",
+   "image_representative": "https://www.sauthon.com/43759-large_default/duo-lit-chambre-transformable-etagere-armoire-up-chene-dore.jpg",
+   "style": [
+    "contemporain",
+    "évolutif",
+    "modulable"
+   ],
+   "confiance": "moyenne",
+   "remarques": "Se situe dans le haut clair de l'échelle « doré ». Un parent pourrait aussi le voir comme un bois clair chaud. Bien plus chaud et doré que la version Silex. Contrôle : Bois doré / miel maintenu. Avec Cannelle, c'est le chêne le plus saturé des bois chauds (≈ #AD8660 sur le flanc d'armoire 3136, à exposition comparable à Nova ≈ #A88868 et Access ≈ #A58466). L'écart avec les chênes clairs chauds (Access, Nova, Tokyo, Arty) reste faible.",
+   "couleurs": [
+    "fonce",
+    "blanc"
+   ]
+  },
+  {
+   "gamme": "UP",
+   "coloris_commercial": "Chêne Silex",
+   "produits_ids": [
+    "3130",
+    "3131",
+    "3132",
+    "3463",
+    "3464"
+   ],
+   "collections_flux": [
+    "UP CHENE SILEX"
+   ],
+   "teinte_client": "Gris",
+   "teinte_detaillee": "chêne grisé taupe (greige moyen, gris-brun), nettement plus brun que le Chêne Silex de la gamme Smile",
+   "teinte_secondaire": "Blanc (barreaux, tiroir de lit)",
+   "couleur_accent": null,
+   "finition": "décor chêne grisé",
+   "hex_approx": "#8C7D70",
+   "image_representative": "https://www.sauthon.com/43775-large_default/duo-lit-chambre-transformable-etagere-armoire-up-chene-silex.jpg",
+   "style": [
+    "contemporain",
+    "évolutif",
+    "modulable"
+   ],
+   "confiance": "moyenne",
+   "remarques": "Le nom « Chêne Silex » cache une teinte différente de celle de Smile : ici un taupe gris-brun moyen, pas un gris clair. Classé Gris parce qu'on le perçoit comme un bois grisé. Il pourrait aussi convenir à un parent qui cherche un bois moyen à foncé froid.",
+   "couleurs": [
+    "gris",
+    "blanc"
+   ]
+  },
+  {
+   "gamme": "SMILE",
+   "coloris_commercial": "Hêtre cendré",
+   "produits_ids": [
+    "3081",
+    "3082",
+    "3083",
+    "3085",
+    "3457"
+   ],
+   "collections_flux": [
+    "SMILE"
+   ],
+   "teinte_client": "Bois clair",
+   "teinte_detaillee": "bois blanchi très pâle (hêtre cendré, presque blanc crème veiné), associé à du blanc",
+   "teinte_secondaire": "Blanc (barreaux, structure d'armoire, caisson du lit combiné)",
+   "couleur_accent": null,
+   "finition": "décor bois blanchi + blanc",
+   "hex_approx": "#DDD5C8",
+   "image_representative": "https://www.sauthon.com/50413-large_default/product.jpg",
+   "style": [
+    "doux",
+    "enfantin",
+    "motifs nuage"
+   ],
+   "confiance": "moyenne",
+   "remarques": "Ce coloris n'est nommé que dans le titre du duo 3457 (« Hêtre cendré »). Les autres titres disent seulement « Smile », et la collection du flux s'appelle simplement SMILE. Le lit combiné 3082 est surtout blanc (seule la porte est en bois pâle) et pourrait aussi relever de « Blanc ». Sur la photo plus ancienne du duo, le bois paraît un peu plus beige naturel que sur les rendus récents. Les titres des duos mentionnent une armoire, mais les photos montrent seulement le lit combiné. [corrigé: image_representative « https://www.sauthon.com/43725-large_default/duo-lit-chambre-transformable-armoire-smile-hetre-cendre.jpg » → « https://www.sauthon.com/50413-large_default/product.jpg »] (La photo du lit 3081 montre bien le bois blanchi ; celle du duo 3457 montrait surtout le combiné blanc.) Contrôle : lit 3081/3083 et armoire 3085 sont à dominante bois pâle, d'où Bois clair maintenu ; bois mesuré ≈ #DFD7CB, le plus pâle de la catégorie.",
+   "couleurs": [
+    "clair",
+    "blanc"
+   ]
+  },
+  {
+   "gamme": "SMILE",
+   "coloris_commercial": "Chêne Silex",
+   "produits_ids": [
+    "3086",
+    "3087",
+    "3090",
+    "3458"
+   ],
+   "collections_flux": [
+    "SMILE CHENE SILEX"
+   ],
+   "teinte_client": "Gris",
+   "teinte_detaillee": "bois grisé clair à moyen, gris neutre veiné",
+   "teinte_secondaire": "Blanc (barreaux, structure d'armoire, caisson du lit combiné)",
+   "couleur_accent": null,
+   "finition": "décor chêne grisé + blanc",
+   "hex_approx": "#A5A39C",
+   "image_representative": "https://www.sauthon.com/50442-large_default/product.jpg",
+   "style": [
+    "doux",
+    "enfantin",
+    "motifs nuage"
+   ],
+   "confiance": "haute",
+   "remarques": "Gris nettement plus froid et plus clair que le Chêne Silex d'UP. Pas de lit 140x70 dans ce coloris dans le flux. [corrigé: image_representative « https://www.sauthon.com/43733-large_default/duo-lit-chambre-transformable-armoire-smile-chene-silex.jpg » → « https://www.sauthon.com/50442-large_default/product.jpg »] (La photo du lit 3086 montre le bois gris ; celle du duo 3458 montrait surtout le combiné blanc.) Contrôle : lit 3086 et armoire 3090 sont à dominante bois gris, contrairement à Nao, Leaf et Teddy où le blanc domine nettement, d'où Gris maintenu.",
+   "couleurs": [
+    "gris",
+    "blanc"
+   ]
+  },
+  {
+   "gamme": "TEDDY",
+   "coloris_commercial": "unique",
+   "produits_ids": [
+    "3033",
+    "3034",
+    "3035",
+    "3036"
+   ],
+   "collections_flux": [
+    "TEDDY"
+   ],
+   "teinte_client": "Blanc",
+   "teinte_detaillee": "blanc pur, avec motifs d'ourson gravés gris-mauve sur les panneaux",
+   "teinte_secondaire": "Gris (bois grisé clair type chêne silex : côtés et arrière du lit, structure de commode et d'armoire)",
+   "couleur_accent": null,
+   "finition": "blanc + décor bois grisé",
+   "hex_approx": "#F5F5F3",
+   "image_representative": "https://www.sauthon.com/41722-large_default/product.jpg",
+   "style": [
+    "classique",
+    "enfantin",
+    "motif ourson"
+   ],
+   "confiance": "haute",
+   "remarques": "Un seul coloris, sans nom dans les titres. Le bois grisé clair se voit surtout sur la structure du lit combiné 3034 (côté de la commode), mais les façades blanches dominent partout. [corrigé: teinte_secondaire « bois grisé clair (côtés et arrière du lit, structure de commode et d'armoire) » → « Gris (bois grisé clair type chêne silex : côtés et arrière du lit, structure de commode et d'armoire) »], aligné sur Nao et Leaf qui ont le même décor gris.",
+   "couleurs": [
+    "blanc",
+    "gris"
+   ]
+  },
+  {
+   "gamme": "SEVENTIES",
+   "coloris_commercial": "Bois Blanc",
+   "produits_ids": [
+    "1816",
+    "2095",
+    "2100",
+    "2377",
+    "3150",
+    "3171"
+   ],
+   "collections_flux": [
+    "SEVENTIES"
+   ],
+   "teinte_client": "Bois clair",
+   "teinte_detaillee": "chêne clair naturel (décor type sonoma), légèrement chaud, associé à du blanc pur ; pieds compas en bois clair",
+   "teinte_secondaire": "Blanc (barreaux et traverses du lit, porte de la commode, portes de l'armoire)",
+   "couleur_accent": null,
+   "finition": "décor bois",
+   "hex_approx": "#D6BC9C",
+   "image_representative": "https://www.sauthon.com/52110-large_default/duo-lit-120x60-commode-seventies-bois-blanc.jpg",
+   "style": [
+    "scandinave",
+    "vintage 70s",
+    "pieds compas"
+   ],
+   "confiance": "haute",
+   "remarques": "Les lits 1816 et 2095 et le lit junior 2377 n'ont pas de coloris dans leur titre. Les photos montrent la version bois + blanc (panneaux chêne, barreaux blancs). Sur la commode, 3 tiroirs sont en chêne et 1 porte est blanche : le bois domine. Sur l'armoire 2100, les façades sont plutôt blanches et la structure en chêne. Sur les photos au mur bleu nuit, le chêne paraît un peu plus doré que sur les photos récentes, mais il reste clair. [corrigé: hex_approx « #d3b696 » → « #D6BC9C »] Harmonisation hex : Seventies et Antonin ont le même décor chêne sonoma. Mesuré dans le même décor photo (mur bleu nuit, commodes 3150 et 3157 : ≈ #D7BA9A et #D9BFA0), donc une pastille commune #D6BC9C pour tous leurs coloris. Reste en Bois clair, contrairement à Access Bois Blanc et Seventies Blanc : ici la commode est à dominante chêne (3 tiroirs bois, 1 porte blanche).",
+   "couleurs": [
+    "clair",
+    "blanc"
+   ]
+  },
+  {
+   "gamme": "SEVENTIES",
+   "coloris_commercial": "Blanc",
+   "produits_ids": [
+    "3151",
+    "3172"
+   ],
+   "collections_flux": [
+    "SEVENTIES"
+   ],
+   "teinte_client": "Blanc",
+   "teinte_detaillee": "blanc pur sur les façades de la commode, structure et dessus en chêne clair ; lit identique à la version Bois Blanc",
+   "teinte_secondaire": "Bois clair (structure de la commode, panneaux du lit, pieds)",
+   "couleur_accent": null,
+   "finition": "décor bois",
+   "hex_approx": "#EEEEEC",
+   "image_representative": "https://www.sauthon.com/52119-large_default/duo-lit-120x60-commode-seventies-blanc.jpg",
+   "style": [
+    "scandinave",
+    "vintage 70s",
+    "pieds compas"
+   ],
+   "confiance": "moyenne",
+   "remarques": "Ce coloris ne se distingue du Bois Blanc que par la commode aux façades entièrement blanches. Le lit (chêne + barreaux blancs) et l'armoire (chêne + portes blanches) sont les mêmes. Sur l'ensemble de la chambre, le blanc et le bois clair sont à peu près à égalité. Le titre du trio 3172, « commode + commode », semble faux : la photo montre lit + commode blanche + armoire.",
+   "couleurs": [
+    "blanc",
+    "clair"
+   ]
+  },
+  {
+   "gamme": "SEVENTIES",
+   "coloris_commercial": "Bois",
+   "produits_ids": [
+    "3274"
+   ],
+   "collections_flux": [
+    "SEVENTIES"
+   ],
+   "teinte_client": "Bois clair",
+   "teinte_detaillee": "chêne clair naturel entièrement bois (décor type sonoma), ton sable légèrement chaud",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "finition": "décor bois",
+   "hex_approx": "#D6BC9C",
+   "image_representative": "https://www.sauthon.com/42903-large_default/product.jpg",
+   "style": [
+    "scandinave",
+    "vintage 70s",
+    "pieds compas"
+   ],
+   "confiance": "haute",
+   "remarques": "Armoire entièrement en chêne. On la voit en fond des ambiances Vanille, Sauge et Terracotta, dont elle est le complément naturel. Dans ces duos, le lit est aussi entièrement en bois, barreaux compris, alors que les lits vendus seuls (1816, 2095) ont des barreaux blancs. Aucun lit « tout bois » vendu seul n'apparaît dans le flux. [corrigé: hex_approx « #dcc2a8 » → « #D6BC9C »] (même décor sonoma que les autres coloris Seventies).",
+   "couleurs": [
+    "clair"
+   ]
+  },
+  {
+   "gamme": "SEVENTIES",
+   "coloris_commercial": "Vanille",
+   "produits_ids": [
+    "3448"
+   ],
+   "collections_flux": [
+    "SEVENTIES"
+   ],
+   "teinte_client": "Bois clair",
+   "teinte_detaillee": "chêne clair naturel ; lit tout bois, barreaux compris",
+   "teinte_secondaire": "Blanc (porte vanille/crème de la commode, ≈ #E8DCC4)",
+   "couleur_accent": null,
+   "finition": "décor bois",
+   "hex_approx": "#D6BC9C",
+   "image_representative": "https://www.sauthon.com/52233-large_default/duo-lit-140x70-commode-seventies-vanille.jpg",
+   "style": [
+    "scandinave",
+    "vintage 70s",
+    "pieds compas"
+   ],
+   "confiance": "haute",
+   "remarques": "Seule la porte de gauche de la commode est couleur vanille (crème chaud, #e8dcc4 environ). Tout le reste est en chêne clair. L'accent est très discret, proche d'un blanc cassé. [corrigé: hex_approx « #d6c0a2 » → « #D6BC9C »] [corrigé: couleur_accent « vanille / crème (porte de la commode) » → « null »] [corrigé: teinte_secondaire « null » → « Blanc (porte vanille/crème de la commode, ≈ #E8DCC4) »] Le crème/vanille relève de l'échelle Blanc (comme les détails blanc lin de Nova Blanc Lin, la porte blanche de Tokyo Blanc ou les façades de Vanille/Mélinée, tous sans couleur d'accent).",
+   "couleurs": [
+    "clair",
+    "beige"
+   ]
+  },
+  {
+   "gamme": "SEVENTIES",
+   "coloris_commercial": "Sauge",
+   "produits_ids": [
+    "3449"
+   ],
+   "collections_flux": [
+    "SEVENTIES"
+   ],
+   "teinte_client": "Bois clair",
+   "teinte_detaillee": "chêne clair naturel ; lit tout bois, barreaux compris",
+   "teinte_secondaire": "Couleur (porte sauge de la commode)",
+   "couleur_accent": "sauge/vert",
+   "finition": "décor bois",
+   "hex_approx": "#D6BC9C",
+   "image_representative": "https://www.sauthon.com/52243-large_default/duo-lit-140x70-commode-seventies-sauge.jpg",
+   "style": [
+    "scandinave",
+    "vintage 70s",
+    "pieds compas"
+   ],
+   "confiance": "haute",
+   "remarques": "Seule la porte de gauche de la commode est vert sauge grisé (#8a978a environ). Tout le reste est en chêne clair. [corrigé: hex_approx « #d6bea0 » → « #D6BC9C »] [corrigé: teinte_secondaire « null » → « Couleur (porte sauge de la commode) »]",
+   "couleurs": [
+    "clair",
+    "sauge"
+   ]
+  },
+  {
+   "gamme": "SEVENTIES",
+   "coloris_commercial": "Terracotta",
+   "produits_ids": [
+    "3450"
+   ],
+   "collections_flux": [
+    "SEVENTIES"
+   ],
+   "teinte_client": "Bois clair",
+   "teinte_detaillee": "chêne clair naturel ; lit tout bois, barreaux compris",
+   "teinte_secondaire": "Couleur (porte terracotta de la commode)",
+   "couleur_accent": "terracotta",
+   "finition": "décor bois",
+   "hex_approx": "#D6BC9C",
+   "image_representative": "https://www.sauthon.com/52254-large_default/duo-lit-140x70-commode-seventies-terracotta.jpg",
+   "style": [
+    "scandinave",
+    "vintage 70s",
+    "pieds compas"
+   ],
+   "confiance": "haute",
+   "remarques": "Seule la porte de gauche de la commode est terracotta, un rose-brique (#b0654f environ). Tout le reste est en chêne clair. [corrigé: hex_approx « #d6bea0 » → « #D6BC9C »] [corrigé: teinte_secondaire « null » → « Couleur (porte terracotta de la commode) »]",
+   "couleurs": [
+    "clair",
+    "terracotta"
+   ]
+  },
+  {
+   "gamme": "SERENA",
+   "coloris_commercial": "unique",
+   "produits_ids": [
+    "2090",
+    "2091",
+    "2093",
+    "3152",
+    "3173",
+    "3610"
+   ],
+   "collections_flux": [
+    "SERENA"
+   ],
+   "teinte_client": "Blanc",
+   "teinte_detaillee": "blanc pur mat ; pieds arqués, chants et dessus de commode en bois clair (hêtre/bouleau naturel)",
+   "teinte_secondaire": "Bois clair (pieds arqués, dessus de commode et d'armoire, chants)",
+   "couleur_accent": null,
+   "finition": null,
+   "hex_approx": "#F2F3F3",
+   "image_representative": "https://www.sauthon.com/52330-large_default/duo-lit-140x70-commode-serena.jpg",
+   "style": [
+    "scandinave",
+    "épuré",
+    "pieds arqués bois"
+   ],
+   "confiance": "haute",
+   "remarques": "Un seul coloris, sans nom dans les titres. Il est cohérent sur toutes les photos : meubles blancs, avec le bois clair seulement en touches (pieds, dessus, chants).",
+   "couleurs": [
+    "blanc",
+    "clair"
+   ]
+  },
+  {
+   "gamme": "ARTY",
+   "coloris_commercial": "Chêne suave",
+   "produits_ids": [
+    "2594",
+    "2595",
+    "2598",
+    "2599",
+    "3153",
+    "3174",
+    "3607",
+    "3950",
+    "3951",
+    "3952"
+   ],
+   "collections_flux": [
+    "ARTY"
+   ],
+   "teinte_client": "Bois clair",
+   "teinte_detaillee": "chêne naturel clair et chaud, aux reflets dorés/jaunes, grain visible ; lit tout bois, barreaux compris ; poignées laiton",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "finition": "décor bois",
+   "hex_approx": "#D2B48E",
+   "image_representative": "https://www.sauthon.com/52505-large_default/trio-lit-120x60-commode-armoire-arty.jpg",
+   "style": [
+    "vintage",
+    "scandinave",
+    "naturel"
+   ],
+   "confiance": "moyenne",
+   "remarques": "Un seul coloris. Le nom « chêne suave » n'apparaît que dans les titres 3951 et 3952, mais toutes les photos montrent le même bois. Ce chêne est un peu plus jaune/doré que celui de Seventies ou d'Antonin, et l'ambiance 3174 accentue ce côté miel. Il reste toutefois clair : il est à la limite de « Bois doré / miel », mais je le classe en Bois clair.",
+   "couleurs": [
+    "clair"
+   ]
+  },
+  {
+   "gamme": "ANTONIN",
+   "coloris_commercial": "Bois",
+   "produits_ids": [
+    "2610",
+    "2613",
+    "2619",
+    "2621",
+    "3157"
+   ],
+   "collections_flux": [
+    "ANTONIN"
+   ],
+   "teinte_client": "Bois clair",
+   "teinte_detaillee": "chêne clair beige type sonoma, ton neutre à peine chaud, grain de sciage marqué ; barreaux et traverses du lit blancs",
+   "teinte_secondaire": "Blanc (barreaux et traverses du lit uniquement)",
+   "couleur_accent": null,
+   "finition": "décor bois",
+   "hex_approx": "#D6BC9C",
+   "image_representative": "https://www.sauthon.com/52145-large_default/duo-lit-120x60-commode-antonin-bois.jpg",
+   "style": [
+    "contemporain",
+    "classique",
+    "tiroir de lit"
+   ],
+   "confiance": "haute",
+   "remarques": "Incohérence : le titre du duo 3157 dit « Bois Blanc », mais sa photo et le nom de son image (« antonin-bois ») montrent la version tout bois. Je l'ai rattaché ici d'après la photo. Le lit combiné évolutif 2621 n'a pas de coloris dans son titre ; sa photo montre la version Bois (commode 4 tiroirs en chêne). [corrigé: hex_approx « #dcc4a8 » → « #D6BC9C »] Harmonisation hex : Seventies et Antonin ont le même décor chêne sonoma. Mesuré dans le même décor photo (mur bleu nuit, commodes 3150 et 3157 : ≈ #D7BA9A et #D9BFA0), donc une pastille commune #D6BC9C pour tous leurs coloris.",
+   "couleurs": [
+    "clair"
+   ]
+  },
+  {
+   "gamme": "ANTONIN",
+   "coloris_commercial": "Bois Blanc",
+   "produits_ids": [
+    "2611",
+    "2620",
+    "3158"
+   ],
+   "collections_flux": [
+    "ANTONIN"
+   ],
+   "teinte_client": "Bois clair",
+   "teinte_detaillee": "chêne clair beige type sonoma, associé à des panneaux blanc pur (panneaux d'extrémité du lit, une porte de l'armoire, tiroir haut de la commode)",
+   "teinte_secondaire": "Blanc (panneaux d'extrémité du lit, une porte d'armoire, tiroir haut de commode)",
+   "couleur_accent": null,
+   "finition": "décor bois",
+   "hex_approx": "#D6BC9C",
+   "image_representative": "https://www.sauthon.com/52150-large_default/duo-lit-120x60-commode-antonin-bois-blanc.jpg",
+   "style": [
+    "contemporain",
+    "classique",
+    "tiroir de lit"
+   ],
+   "confiance": "haute",
+   "remarques": "Incohérence : le titre du duo 3158 dit « Bois », mais sa photo et le nom de son image (« antonin-bois-blanc ») montrent la version bois + blanc. Je l'ai rattaché ici d'après la photo. Le bois domine sur l'armoire (1 porte blanche sur 2) et sur la commode (1 tiroir blanc sur 3). Sur le lit, le blanc est à peu près à égalité avec le bois. [corrigé: hex_approx « #dcc4a8 » → « #D6BC9C »] [corrigé: teinte_secondaire « Blanc » → « Blanc (panneaux d'extrémité du lit, une porte d'armoire, tiroir haut de commode) »]",
+   "couleurs": [
+    "clair",
+    "blanc"
+   ]
+  },
+  {
+   "gamme": "ELEONORE",
+   "coloris_commercial": "Kaki",
+   "produits_ids": [
+    "2795",
+    "2796",
+    "2798",
+    "3140",
+    "3162",
+    "3609"
+   ],
+   "collections_flux": [
+    "ELEONORE KAKI"
+   ],
+   "teinte_client": "Couleur",
+   "teinte_detaillee": "vert kaki / olive grisé uni mat, sur tout le meuble (pieds compris)",
+   "teinte_secondaire": "Bois clair (plateau de la commode et dessus de l'armoire, en chêne clair)",
+   "couleur_accent": "kaki",
+   "finition": null,
+   "hex_approx": "#7C8268",
+   "image_representative": "https://www.sauthon.com/52456-large_default/trio-lit-120x60-commode-armoire-eleonore-kaki.jpg",
+   "style": [
+    "classique chic",
+    "moderne",
+    "rainures décoratives"
+   ],
+   "confiance": "haute",
+   "remarques": "Un seul coloris dans le flux (collection « ELEONORE KAKI »). Le vert kaki recouvre tout le meuble, sauf un fin plateau en chêne clair sur la commode et l'armoire. Dans les photos, la teinte mesurée tire vers le gris-olive à cause de l'éclairage, mais on la perçoit bien comme un vert kaki. D'autres coloris d'Eléonore existent peut-être chez Sauthon, mais ils ne sont pas dans ce flux.",
+   "couleurs": [
+    "kaki",
+    "clair"
+   ]
+  },
+  {
+   "gamme": "AZUR",
+   "coloris_commercial": "unique (chêne naturel)",
+   "produits_ids": [
+    "3178",
+    "3179",
+    "3180",
+    "3181",
+    "3182",
+    "3421",
+    "3433"
+   ],
+   "collections_flux": [
+    "AZUR"
+   ],
+   "teinte_client": "Bois clair",
+   "teinte_detaillee": "chêne naturel clair type sonoma, veinage marqué, beige légèrement chaud",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "finition": "décor bois (veinage chêne imprimé visible)",
+   "hex_approx": "#C4A383",
+   "image_representative": "https://www.sauthon.com/43529-large_default/trio-lit-120x60-commode-armoire-azur.jpg",
+   "style": [
+    "naturel",
+    "classique",
+    "cocooning"
+   ],
+   "confiance": "moyenne",
+   "remarques": "Tout le mobilier est entièrement en bois, sans façade colorée (lits à tête arrondie, commode 2 portes, armoire avec niche). Un seul coloris est visible sur les 7 photos. Le chêne est pâle sur les photos des lits mais paraît plus doré sur celle de la commode au soleil : la teinte est à la limite du bois doré/miel, un peu plus claire et plus neutre que Cannelle.",
+   "couleurs": [
+    "clair"
+   ]
+  },
+  {
+   "gamme": "CANNELLE",
+   "coloris_commercial": "unique (chêne doré)",
+   "produits_ids": [
+    "3202",
+    "3203",
+    "3205",
+    "3422",
+    "3428",
+    "3557"
+   ],
+   "collections_flux": [
+    "CANNELLE"
+   ],
+   "teinte_client": "Bois doré / miel",
+   "teinte_detaillee": "chêne naturel doré, chaud, teinte moyenne, veinage fin et droit",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "finition": "décor bois",
+   "hex_approx": "#B98D68",
+   "image_representative": "https://www.sauthon.com/52534-large_default/trio-lit-120x60-commode-armoire-cannelle.jpg",
+   "style": [
+    "naturel",
+    "scandinave",
+    "épuré"
+   ],
+   "confiance": "moyenne",
+   "remarques": "Les pièces sont entièrement en bois, avec le même modèle que Vanille mais sans façade blanche. Le chêne est un peu plus foncé et plus chaud que celui d'Azur, et l'armoire paraît nettement miel. La teinte reste proche de la limite avec le bois clair, et l'ambiance chaude des photos (papier peint orangé, soleil) peut l'accentuer. La commode seule n'est pas dans le flux, elle n'apparaît que dans les duos et le trio. Contrôle : Bois doré / miel maintenu. Dans le même décor photo, l'armoire Cannelle (≈ #D3AA83) est un peu plus foncée et plus chaude que celles d'Azur (≈ #D5B394) et d'Access Bois (≈ #DEBF9D). L'écart reste faible : c'est la frontière basse de la catégorie.",
+   "couleurs": [
+    "fonce"
+   ]
+  },
+  {
+   "gamme": "VANILLE",
+   "coloris_commercial": "unique (blanc vanille & chêne)",
+   "produits_ids": [
+    "3209",
+    "3210",
+    "3212",
+    "3423",
+    "3429",
+    "3558"
+   ],
+   "collections_flux": [
+    "VANILLE"
+   ],
+   "teinte_client": "Blanc",
+   "teinte_detaillee": "blanc cassé / vanille (portes d'armoire, façades de commode, barreaux du lit) associé à un chêne naturel doré",
+   "teinte_secondaire": "Bois doré / miel (chêne naturel doré : structure, panneaux du lit, tiroir, chants)",
+   "couleur_accent": null,
+   "finition": "décor bois + façades unies blanc cassé",
+   "hex_approx": "#EDE6DC",
+   "image_representative": "https://www.sauthon.com/52536-large_default/trio-lit-120x60-commode-armoire-vanille.jpg",
+   "style": [
+    "scandinave",
+    "doux",
+    "bicolore"
+   ],
+   "confiance": "moyenne",
+   "remarques": "C'est la version bicolore de Cannelle, avec le même chêne doré. Le blanc domine sur l'armoire et les façades de commode. Sur le lit seul, le bois domine (grands panneaux, tiroir) et le blanc se limite aux barreaux et aux rails. L'équilibre est donc assez partagé : Vanille doit aussi remonter pour « Bois doré / miel » via la teinte secondaire. La commode seule n'est pas dans le flux. [corrigé: teinte_secondaire « chêne naturel doré (structure, panneaux du lit, tiroir, chants) » → « Bois doré / miel (chêne naturel doré : structure, panneaux du lit, tiroir, chants) »]",
+   "couleurs": [
+    "blanc",
+    "fonce"
+   ]
+  },
+  {
+   "gamme": "NATURE",
+   "coloris_commercial": "unique (blanc & bois clair)",
+   "produits_ids": [
+    "3216",
+    "3217",
+    "3219",
+    "3420",
+    "3427",
+    "3556"
+   ],
+   "collections_flux": [
+    "NATURE"
+   ],
+   "teinte_client": "Blanc",
+   "teinte_detaillee": "blanc pur (portes d'armoire, façades de commode, barreaux) associé à un bois très clair de type hêtre ou chêne blanchi, légèrement rosé",
+   "teinte_secondaire": "Bois clair (hêtre/chêne blanchi : panneaux du lit, structure, pieds, baguettes verticales de l'armoire et de la commode)",
+   "couleur_accent": null,
+   "finition": "décor bois clair + façades unies blanches",
+   "hex_approx": "#F1EEEA",
+   "image_representative": "https://www.sauthon.com/52531-large_default/trio-lit-120x60-commode-armoire-nature.jpg",
+   "style": [
+    "scandinave",
+    "moderne",
+    "lumineux",
+    "bicolore"
+   ],
+   "confiance": "moyenne",
+   "remarques": "Blanc plus pur et bois nettement plus pâle que Vanille et Cannelle. Le bois fait partie des plus clairs de ces gammes, presque blanchi. Sur les lits seuls, les panneaux en bois clair dominent et le blanc se limite aux barreaux : Nature doit aussi remonter pour « Bois clair ». La commode seule n'est pas dans le flux. [corrigé: teinte_secondaire « bois clair pâle (hêtre/chêne blanchi) : panneaux du lit, structure, pieds, baguettes verticales sur l'armoire et la commode » → « Bois clair (hêtre/chêne blanchi : panneaux du lit, structure, pieds, baguettes verticales de l'armoire et de la commode) »]",
+   "couleurs": [
+    "blanc",
+    "clair"
+   ]
+  },
+  {
+   "gamme": "MELINEE",
+   "coloris_commercial": "unique (crème & chêne clair)",
+   "produits_ids": [
+    "3639",
+    "3640",
+    "3642",
+    "3662",
+    "3663"
+   ],
+   "collections_flux": [
+    "Mélinée"
+   ],
+   "teinte_client": "Blanc",
+   "teinte_detaillee": "crème / lin sablé (façades d'armoire et de commode, panneaux du lit 140x70) associé à un chêne clair légèrement grisé",
+   "teinte_secondaire": "Bois clair (chêne clair grisé : structure, pieds compas, baguette d'armoire, lit 120x60 transformable)",
+   "couleur_accent": null,
+   "finition": "décor chêne + façades unies crème",
+   "hex_approx": "#E4D8C4",
+   "image_representative": "https://www.sauthon.com/52548-large_default/trio-lit-140x70cm-commode-armoire-melinee.jpg",
+   "style": [
+    "rétro / années 70",
+    "scandinave",
+    "doux"
+   ],
+   "confiance": "moyenne",
+   "remarques": "Attention, le titre et la photo ne concordent pas selon le modèle de lit. Le lit 120x60 transformable (3639) est entièrement en chêne clair grisé, sans façade crème, avec un tiroir. Le trio qui l'inclut (3662) mélange donc un lit tout bois avec une commode et une armoire crème. Le lit évolutif 140x70 (3640), l'armoire (3642) et le trio 140 (3663) sont crème et chêne, avec des pieds compas. La couleur est un crème beige-sable, et non un blanc pur. La commode seule n'est pas dans le flux. [corrigé: teinte_secondaire « chêne clair grisé (structure, pieds compas, baguette centrale de l'armoire, lit 120x60 transformable) » → « Bois clair (chêne clair grisé : structure, pieds compas, baguette d'armoire, lit 120x60 transformable) »]",
+   "couleurs": [
+    "beige",
+    "clair"
+   ]
+  },
+  {
+   "gamme": "BASIC",
+   "coloris_commercial": "Blanc (bouton boule blanc)",
+   "produits_ids": [
+    "3026"
+   ],
+   "collections_flux": [
+    "BASIC"
+   ],
+   "teinte_client": "Blanc",
+   "teinte_detaillee": "blanc pur, boutons boule blancs",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "finition": null,
+   "hex_approx": "#F2F2F2",
+   "image_representative": "https://www.sauthon.com/50383-large_default/product.jpg",
+   "style": [
+    "classique",
+    "épuré"
+   ],
+   "confiance": "haute",
+   "remarques": "Seule l'armoire existe dans le flux avec les boutons boule blancs. Aucun lit combiné n'est présent dans cette version.",
+   "couleurs": [
+    "blanc"
+   ]
+  },
+  {
+   "gamme": "BASIC",
+   "coloris_commercial": "Rose (boutons cœur)",
+   "produits_ids": [
+    "3020",
+    "3027"
+   ],
+   "collections_flux": [
+    "BASIC"
+   ],
+   "teinte_client": "Blanc",
+   "teinte_detaillee": "blanc pur, boutons en forme de cœur rose pâle",
+   "teinte_secondaire": null,
+   "couleur_accent": "rose",
+   "finition": null,
+   "hex_approx": "#F2F2F2",
+   "image_representative": "https://www.sauthon.com/50352-large_default/product.jpg",
+   "style": [
+    "classique",
+    "épuré",
+    "doux"
+   ],
+   "confiance": "haute",
+   "remarques": "Le meuble est entièrement blanc. 'Rose' ne désigne que les boutons de porte en forme de cœur, un accent très discret.",
+   "couleurs": [
+    "blanc",
+    "rose"
+   ]
+  },
+  {
+   "gamme": "BASIC",
+   "coloris_commercial": "Gris (boutons étoile)",
+   "produits_ids": [
+    "3021",
+    "3028"
+   ],
+   "collections_flux": [
+    "BASIC"
+   ],
+   "teinte_client": "Blanc",
+   "teinte_detaillee": "blanc pur, boutons en forme d'étoile gris clair",
+   "teinte_secondaire": null,
+   "couleur_accent": "gris",
+   "finition": null,
+   "hex_approx": "#F2F2F2",
+   "image_representative": "https://www.sauthon.com/50356-large_default/product.jpg",
+   "style": [
+    "classique",
+    "épuré"
+   ],
+   "confiance": "haute",
+   "remarques": "Le meuble est entièrement blanc. 'Gris' ne désigne que les boutons étoile gris clair, un accent discret. Le titre 3021 écrit 'Grise' et le titre 3028 écrit 'Gris'.",
+   "couleurs": [
+    "blanc",
+    "gris"
+   ]
+  },
+  {
+   "gamme": "FIRST",
+   "coloris_commercial": "Blanc",
+   "produits_ids": [
+    "3031",
+    "3125",
+    "3126",
+    "3459"
+   ],
+   "collections_flux": [
+    "FIRST"
+   ],
+   "teinte_client": "Blanc",
+   "teinte_detaillee": "blanc pur, avec des chants blancs également",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "finition": null,
+   "hex_approx": "#F2F2F2",
+   "image_representative": "https://www.sauthon.com/42146-large_default/product.jpg",
+   "style": [
+    "minimaliste",
+    "scandinave",
+    "épuré"
+   ],
+   "confiance": "haute",
+   "remarques": "L'image du DUO FIRST BLANC (3459) est strictement identique, au fichier près (même md5), à celle du DUO BLANC BOIS (3460). Elle montre la version à chants bois, donc la photo de 3459 est fausse. Le lit tout barreaux 3031 et le lit à panneaux 3125 sont deux modèles différents, tous deux blancs. L'armoire ouverte n'existe dans le flux qu'en Blanc Bois.",
+   "couleurs": [
+    "blanc"
+   ]
+  },
+  {
+   "gamme": "FIRST",
+   "coloris_commercial": "Blanc Bois",
+   "produits_ids": [
+    "3127",
+    "3128",
+    "3460"
+   ],
+   "collections_flux": [
+    "FIRST"
+   ],
+   "teinte_client": "Blanc",
+   "teinte_detaillee": "façades et panneaux blanc pur, chants (tranches) bois clair effet contreplaqué/bouleau",
+   "teinte_secondaire": "Bois clair (chants effet contreplaqué)",
+   "couleur_accent": null,
+   "finition": null,
+   "hex_approx": "#F0EFEC",
+   "image_representative": "https://www.sauthon.com/43750-large_default/duo-lit-chambre-transformable-armoire-first-blanc-bois.jpg",
+   "style": [
+    "scandinave",
+    "minimaliste",
+    "naturel"
+   ],
+   "confiance": "haute",
+   "remarques": "Le blanc domine largement : seuls les chants visibles des panneaux sont en bois clair. La différence avec la version Blanc est subtile sur photo.",
+   "couleurs": [
+    "blanc",
+    "clair"
+   ]
+  },
+  {
+   "gamme": "FIRST",
+   "coloris_commercial": "Vernis naturel",
+   "produits_ids": [
+    "3032"
+   ],
+   "collections_flux": [
+    "FIRST"
+   ],
+   "teinte_client": "Bois clair",
+   "teinte_detaillee": "hêtre/pin naturel verni, bois clair légèrement chaud",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "finition": "bois verni",
+   "hex_approx": "#C9A67C",
+   "image_representative": "https://www.sauthon.com/44843-large_default/product.jpg",
+   "style": [
+    "naturel",
+    "scandinave",
+    "simple"
+   ],
+   "confiance": "haute",
+   "remarques": "Seul le lit 120x60 tout barreaux existe dans cette teinte. C'est un bois pâle légèrement chaud, qui reste clair et n'est pas un miel soutenu.",
+   "couleurs": [
+    "clair"
+   ]
+  },
+  {
+   "gamme": "JOY NATUREL",
+   "coloris_commercial": "Naturel (blanc et pieds bois)",
+   "produits_ids": [
+    "3114",
+    "3115",
+    "3116",
+    "3118",
+    "3445",
+    "3446",
+    "3455"
+   ],
+   "collections_flux": [
+    "JOY NATUREL"
+   ],
+   "teinte_client": "Blanc",
+   "teinte_detaillee": "blanc pur, avec pieds compas et poignées en hêtre naturel clair",
+   "teinte_secondaire": "Bois clair (pieds et poignées hêtre naturel)",
+   "couleur_accent": null,
+   "finition": null,
+   "hex_approx": "#F2F2F2",
+   "image_representative": "https://www.sauthon.com/44004-large_default/trio-lit-120x60-commode-armoire-joy-naturel.jpg",
+   "style": [
+    "scandinave",
+    "épuré"
+   ],
+   "confiance": "haute",
+   "remarques": "Le nom 'Naturel' désigne seulement les pieds et les poignées en bois naturel : le meuble lui-même est blanc. La gamme n'a qu'un seul coloris.",
+   "couleurs": [
+    "blanc",
+    "clair"
+   ]
+  },
+  {
+   "gamme": "MOKKA",
+   "coloris_commercial": "Décor chêne Mokka",
+   "produits_ids": [
+    "3645",
+    "3647",
+    "3648",
+    "3664",
+    "3946",
+    "3948",
+    "3949",
+    "4155"
+   ],
+   "collections_flux": [
+    "MOKKA",
+    "Mokka"
+   ],
+   "teinte_client": "Bois foncé",
+   "teinte_detaillee": "chêne brun moyen-foncé légèrement grisé (taupe/café), pieds bois brun",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "finition": "décor bois",
+   "hex_approx": "#86694D",
+   "image_representative": "https://www.sauthon.com/52550-large_default/trio-lit-140x70cm-commode-armoire-mokka.jpg",
+   "style": [
+    "vintage",
+    "mid-century",
+    "naturel"
+   ],
+   "confiance": "moyenne",
+   "remarques": "Teinte à la limite entre un bois moyen et un bois foncé. Le meuble est nettement plus sombre et plus brun que le parquet chêne clair des photos, mais plus clair qu'un noyer. Il tire sur le froid (taupe) et non sur le doré/miel. Avec un fort éclairage (armoire 3647), il paraît plus clair. La gamme n'a qu'un seul coloris. La collection est écrite de deux façons dans le flux (Mokka / MOKKA). Contrôle : Bois foncé maintenu. C'est le seul bois brun du catalogue, nettement plus sombre que tous les chênes clairs (panneau de lit ≈ #7D6248) et plus brun que UP Chêne Silex, classé Gris.",
+   "couleurs": [
+    "fonce"
+   ]
+  },
+  {
+   "gamme": "1ER PRIX BLANC",
+   "coloris_commercial": "",
+   "produits_ids": [
+    "2107",
+    "2151"
+   ],
+   "collections_flux": [],
+   "teinte_client": "Blanc",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#EEEEEC",
+   "image_representative": "https://www.sauthon.com/38032-large_default/product.jpg",
+   "style": [],
+   "couleurs": [
+    "blanc"
+   ],
+   "source": "photo-2026-11-23"
+  },
+  {
+   "gamme": "ALIX",
+   "coloris_commercial": "",
+   "produits_ids": [
+    "3583"
+   ],
+   "collections_flux": [],
+   "teinte_client": "Blanc",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#F5F5F5",
+   "image_representative": "https://www.sauthon.com/44353-large_default/product.jpg",
+   "style": [],
+   "couleurs": [
+    "blanc",
+    "gris"
+   ],
+   "source": "photo-2026-11-23"
+  },
+  {
+   "gamme": "ANGELE",
+   "coloris_commercial": "",
+   "produits_ids": [
+    "3993",
+    "3994",
+    "3995",
+    "3996"
+   ],
+   "collections_flux": [],
+   "teinte_client": "Blanc",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#F2EEE6",
+   "image_representative": "https://www.sauthon.com/51898-large_default/product.jpg",
+   "style": [],
+   "couleurs": [
+    "blanc"
+   ],
+   "source": "photo-2026-11-23"
+  },
+  {
+   "gamme": "BALLOON",
+   "coloris_commercial": "",
+   "produits_ids": [
+    "3650"
+   ],
+   "collections_flux": [],
+   "teinte_client": "Bois clair",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#C8AD8C",
+   "image_representative": "https://www.sauthon.com/44708-large_default/product.jpg",
+   "style": [],
+   "couleurs": [
+    "clair",
+    "blanc"
+   ],
+   "source": "photo-2026-11-23"
+  },
+  {
+   "gamme": "BAMBIN",
+   "coloris_commercial": "Blanc et bois",
+   "produits_ids": [
+    "2432"
+   ],
+   "collections_flux": [],
+   "teinte_client": "Blanc",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#F2F2F2",
+   "image_representative": "https://www.sauthon.com/39080-large_default/product.jpg",
+   "style": [],
+   "couleurs": [
+    "blanc",
+    "clair"
+   ],
+   "source": "photo-2026-11-23"
+  },
+  {
+   "gamme": "BAMBIN",
+   "coloris_commercial": "Bois",
+   "produits_ids": [
+    "2449"
+   ],
+   "collections_flux": [],
+   "teinte_client": "Bois clair",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#E4C6A9",
+   "image_representative": "https://www.sauthon.com/39126-large_default/product.jpg",
+   "style": [],
+   "couleurs": [
+    "clair"
+   ],
+   "source": "photo-2026-11-23"
+  },
+  {
+   "gamme": "BAMBIN",
+   "coloris_commercial": "Bois et Corail",
+   "produits_ids": [
+    "2442",
+    "2453"
+   ],
+   "collections_flux": [],
+   "teinte_client": "Bois clair",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#CDB298",
+   "image_representative": "https://www.sauthon.com/39111-large_default/product.jpg",
+   "style": [],
+   "couleurs": [
+    "clair",
+    "corail"
+   ],
+   "source": "photo-2026-11-23"
+  },
+  {
+   "gamme": "BAMBIN",
+   "coloris_commercial": "Bois et Gris Volcan",
+   "produits_ids": [
+    "2441",
+    "2452"
+   ],
+   "collections_flux": [],
+   "teinte_client": "Bois clair",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#CDB297",
+   "image_representative": "https://www.sauthon.com/39109-large_default/product.jpg",
+   "style": [],
+   "couleurs": [
+    "clair",
+    "gris"
+   ],
+   "source": "photo-2026-11-23"
+  },
+  {
+   "gamme": "BAMBIN",
+   "coloris_commercial": "Bois et tilleul",
+   "produits_ids": [
+    "2451"
+   ],
+   "collections_flux": [],
+   "teinte_client": "Bois clair",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#DCC2A6",
+   "image_representative": "https://www.sauthon.com/39130-large_default/product.jpg",
+   "style": [],
+   "couleurs": [
+    "clair",
+    "vert"
+   ],
+   "source": "photo-2026-11-23"
+  },
+  {
+   "gamme": "BAMBIN",
+   "coloris_commercial": "Corail",
+   "produits_ids": [
+    "2436"
+   ],
+   "collections_flux": [],
+   "teinte_client": "Couleur",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#F8765E",
+   "image_representative": "https://www.sauthon.com/39092-large_default/product.jpg",
+   "style": [],
+   "couleurs": [
+    "corail",
+    "clair"
+   ],
+   "source": "photo-2026-11-23"
+  },
+  {
+   "gamme": "BAMBIN",
+   "coloris_commercial": "Gris Volcan",
+   "produits_ids": [
+    "2435"
+   ],
+   "collections_flux": [],
+   "teinte_client": "Gris",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#575D5D",
+   "image_representative": "https://www.sauthon.com/39090-large_default/product.jpg",
+   "style": [],
+   "couleurs": [
+    "gris",
+    "clair"
+   ],
+   "source": "photo-2026-11-23"
+  },
+  {
+   "gamme": "BAMBIN",
+   "coloris_commercial": "Tilleul",
+   "produits_ids": [
+    "2434"
+   ],
+   "collections_flux": [],
+   "teinte_client": "Couleur",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#B0C1BB",
+   "image_representative": "https://www.sauthon.com/39088-large_default/product.jpg",
+   "style": [],
+   "couleurs": [
+    "vert",
+    "clair"
+   ],
+   "source": "photo-2026-11-23"
+  },
+  {
+   "gamme": "BASILE",
+   "coloris_commercial": "",
+   "produits_ids": [
+    "4135",
+    "4136"
+   ],
+   "collections_flux": [],
+   "teinte_client": "Couleur",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#E2D6C8",
+   "image_representative": "https://www.sauthon.com/53794-large_default/product.jpg",
+   "style": [],
+   "couleurs": [
+    "beige",
+    "clair"
+   ],
+   "source": "photo-2026-11-23"
+  },
+  {
+   "gamme": "BOHEME",
+   "coloris_commercial": "",
+   "produits_ids": [
+    "4115",
+    "4116",
+    "4117",
+    "4137",
+    "4138",
+    "4140"
+   ],
+   "collections_flux": [],
+   "teinte_client": "Bois clair",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#B79779",
+   "image_representative": "https://www.sauthon.com/53817-large_default/product.jpg",
+   "style": [],
+   "couleurs": [
+    "clair"
+   ],
+   "source": "photo-2026-11-23"
+  },
+  {
+   "gamme": "CAMILLE",
+   "coloris_commercial": "",
+   "produits_ids": [
+    "3862",
+    "3863",
+    "3865",
+    "3867",
+    "3868"
+   ],
+   "collections_flux": [],
+   "teinte_client": "Blanc",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#F4F0E7",
+   "image_representative": "https://www.sauthon.com/46324-large_default/product.jpg",
+   "style": [],
+   "couleurs": [
+    "blanc",
+    "clair"
+   ],
+   "source": "photo-2026-11-23"
+  },
+  {
+   "gamme": "CHOCO",
+   "coloris_commercial": "",
+   "produits_ids": [
+    "4111",
+    "4112",
+    "4113",
+    "4142",
+    "4143",
+    "4144"
+   ],
+   "collections_flux": [],
+   "teinte_client": "Bois foncé",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#84594A",
+   "image_representative": "https://www.sauthon.com/53816-large_default/product.jpg",
+   "style": [],
+   "couleurs": [
+    "fonce",
+    "marron"
+   ],
+   "source": "photo-2026-11-23"
+  },
+  {
+   "gamme": "COSY",
+   "coloris_commercial": "",
+   "produits_ids": [
+    "2184"
+   ],
+   "collections_flux": [],
+   "teinte_client": "Gris",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#C6C0B8",
+   "image_representative": "https://www.sauthon.com/38258-large_default/product.jpg",
+   "style": [],
+   "couleurs": [
+    "gris",
+    "blanc"
+   ],
+   "source": "photo-2026-11-23"
+  },
+  {
+   "gamme": "DARKGREY",
+   "coloris_commercial": "",
+   "produits_ids": [
+    "1455"
+   ],
+   "collections_flux": [],
+   "teinte_client": "Gris",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#474548",
+   "image_representative": "https://www.sauthon.com/36567-large_default/product.jpg",
+   "style": [],
+   "couleurs": [
+    "gris",
+    "blanc",
+    "clair"
+   ],
+   "source": "photo-2026-11-23"
+  },
+  {
+   "gamme": "ECLIPSE",
+   "coloris_commercial": "Blanc",
+   "produits_ids": [
+    "2280"
+   ],
+   "collections_flux": [],
+   "teinte_client": "Blanc",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#EFEBE0",
+   "image_representative": "https://www.sauthon.com/45087-large_default/product.jpg",
+   "style": [],
+   "couleurs": [
+    "blanc",
+    "clair"
+   ],
+   "source": "photo-2026-11-23"
+  },
+  {
+   "gamme": "ECLIPSE",
+   "coloris_commercial": "Bleu nuit",
+   "produits_ids": [
+    "2423"
+   ],
+   "collections_flux": [],
+   "teinte_client": "Couleur",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#2F394E",
+   "image_representative": "https://www.sauthon.com/39043-large_default/product.jpg",
+   "style": [],
+   "couleurs": [
+    "bleu",
+    "clair"
+   ],
+   "source": "photo-2026-11-23"
+  },
+  {
+   "gamme": "ECLIPSE",
+   "coloris_commercial": "Corail",
+   "produits_ids": [
+    "2424"
+   ],
+   "collections_flux": [],
+   "teinte_client": "Couleur",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#D57455",
+   "image_representative": "https://www.sauthon.com/39046-large_default/product.jpg",
+   "style": [],
+   "couleurs": [
+    "corail",
+    "clair"
+   ],
+   "source": "photo-2026-11-23"
+  },
+  {
+   "gamme": "ECLIPSE",
+   "coloris_commercial": "Gris Volcan",
+   "produits_ids": [
+    "2422"
+   ],
+   "collections_flux": [],
+   "teinte_client": "Gris",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#454B4B",
+   "image_representative": "https://www.sauthon.com/39040-large_default/product.jpg",
+   "style": [],
+   "couleurs": [
+    "gris",
+    "clair"
+   ],
+   "source": "photo-2026-11-23"
+  },
+  {
+   "gamme": "ECLIPSE",
+   "coloris_commercial": "Bleu tilleul",
+   "produits_ids": [
+    "2421"
+   ],
+   "collections_flux": [],
+   "teinte_client": "Couleur",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#96B0A6",
+   "image_representative": "https://www.sauthon.com/39037-large_default/product.jpg",
+   "style": [],
+   "couleurs": [
+    "vert",
+    "clair"
+   ],
+   "source": "photo-2026-11-23"
+  },
+  {
+   "gamme": "ELODIE COULEUR",
+   "coloris_commercial": "Bleu d'eau",
+   "produits_ids": [
+    "186"
+   ],
+   "collections_flux": [],
+   "teinte_client": "Couleur",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#CCE5EE",
+   "image_representative": "https://www.sauthon.com/35391-large_default/product.jpg",
+   "style": [],
+   "couleurs": [
+    "bleu"
+   ],
+   "source": "photo-2026-11-23"
+  },
+  {
+   "gamme": "ELODIE COULEUR",
+   "coloris_commercial": "Gris clair",
+   "produits_ids": [
+    "199"
+   ],
+   "collections_flux": [],
+   "teinte_client": "Gris",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#D9DDDB",
+   "image_representative": "https://www.sauthon.com/35394-large_default/product.jpg",
+   "style": [],
+   "couleurs": [
+    "gris"
+   ],
+   "source": "photo-2026-11-23"
+  },
+  {
+   "gamme": "ESMEE",
+   "coloris_commercial": "",
+   "produits_ids": [
+    "2959"
+   ],
+   "collections_flux": [],
+   "teinte_client": "Couleur",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#E8867A",
+   "image_representative": "https://www.sauthon.com/41486-large_default/product.jpg",
+   "style": [],
+   "couleurs": [
+    "rose",
+    "clair"
+   ],
+   "source": "photo-2026-11-23"
+  },
+  {
+   "gamme": "GALOPIN",
+   "coloris_commercial": "Blanc et bois",
+   "produits_ids": [
+    "2462"
+   ],
+   "collections_flux": [],
+   "teinte_client": "Bois clair",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#D5C0A8",
+   "image_representative": "https://www.sauthon.com/39168-large_default/product.jpg",
+   "style": [],
+   "couleurs": [
+    "clair",
+    "blanc"
+   ],
+   "source": "photo-2026-11-23"
+  },
+  {
+   "gamme": "GALOPIN",
+   "coloris_commercial": "Corail et bois",
+   "produits_ids": [
+    "2465",
+    "2470"
+   ],
+   "collections_flux": [],
+   "teinte_client": "Bois clair",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#D5C0A8",
+   "image_representative": "https://www.sauthon.com/39180-large_default/product.jpg",
+   "style": [],
+   "couleurs": [
+    "clair",
+    "corail"
+   ],
+   "source": "photo-2026-11-23"
+  },
+  {
+   "gamme": "GALOPIN",
+   "coloris_commercial": "Gris Volcan et bois",
+   "produits_ids": [
+    "2464",
+    "2469"
+   ],
+   "collections_flux": [],
+   "teinte_client": "Bois clair",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#D5C0A8",
+   "image_representative": "https://www.sauthon.com/39177-large_default/product.jpg",
+   "style": [],
+   "couleurs": [
+    "clair",
+    "gris"
+   ],
+   "source": "photo-2026-11-23"
+  },
+  {
+   "gamme": "GALOPIN",
+   "coloris_commercial": "Tilleul et bois",
+   "produits_ids": [
+    "2463",
+    "2468"
+   ],
+   "collections_flux": [],
+   "teinte_client": "Bois clair",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#D5C0A8",
+   "image_representative": "https://www.sauthon.com/39173-large_default/product.jpg",
+   "style": [],
+   "couleurs": [
+    "clair",
+    "vert"
+   ],
+   "source": "photo-2026-11-23"
+  },
+  {
+   "gamme": "GALOPIN BLANC",
+   "coloris_commercial": "",
+   "produits_ids": [
+    "3617"
+   ],
+   "collections_flux": [],
+   "teinte_client": "Blanc",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#F5F5F3",
+   "image_representative": "https://www.sauthon.com/45089-large_default/product.jpg",
+   "style": [],
+   "couleurs": [
+    "blanc",
+    "clair"
+   ],
+   "source": "photo-2026-11-23"
+  },
+  {
+   "gamme": "GRAPHIC",
+   "coloris_commercial": "",
+   "produits_ids": [
+    "2083"
+   ],
+   "collections_flux": [],
+   "teinte_client": "Blanc",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#F0F2F1",
+   "image_representative": "https://www.sauthon.com/37921-large_default/product.jpg",
+   "style": [],
+   "couleurs": [
+    "blanc"
+   ],
+   "source": "photo-2026-11-23"
+  },
+  {
+   "gamme": "HAPPY",
+   "coloris_commercial": "",
+   "produits_ids": [
+    "2602"
+   ],
+   "collections_flux": [],
+   "teinte_client": "Blanc",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#F8F7F3",
+   "image_representative": "https://www.sauthon.com/39800-large_default/product.jpg",
+   "style": [],
+   "couleurs": [
+    "blanc",
+    "clair"
+   ],
+   "source": "photo-2026-11-23"
+  },
+  {
+   "gamme": "ILOT BEBE",
+   "coloris_commercial": "",
+   "produits_ids": [
+    "3926"
+   ],
+   "collections_flux": [],
+   "teinte_client": "Bois clair",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#E1C4A3",
+   "image_representative": "https://www.sauthon.com/50127-large_default/product.jpg",
+   "style": [],
+   "couleurs": [
+    "clair"
+   ],
+   "source": "photo-2026-11-23"
+  },
+  {
+   "gamme": "LOUANE",
+   "coloris_commercial": "",
+   "produits_ids": [
+    "3585"
+   ],
+   "collections_flux": [],
+   "teinte_client": "Blanc",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#F0F0F0",
+   "image_representative": "https://www.sauthon.com/44365-large_default/product.jpg",
+   "style": [],
+   "couleurs": [
+    "blanc",
+    "gris"
+   ],
+   "source": "photo-2026-11-23"
+  },
+  {
+   "gamme": "MIAMI",
+   "coloris_commercial": "Blanc et bois clair",
+   "produits_ids": [
+    "3564"
+   ],
+   "collections_flux": [],
+   "teinte_client": "Blanc",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#F2F2F2",
+   "image_representative": "https://www.sauthon.com/44313-large_default/product.jpg",
+   "style": [],
+   "couleurs": [
+    "blanc",
+    "clair"
+   ],
+   "source": "photo-2026-11-23"
+  },
+  {
+   "gamme": "MIAMI",
+   "coloris_commercial": "Bois clair",
+   "produits_ids": [
+    "3567"
+   ],
+   "collections_flux": [],
+   "teinte_client": "Bois clair",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#CDBDA8",
+   "image_representative": "https://www.sauthon.com/44329-large_default/product.jpg",
+   "style": [],
+   "couleurs": [
+    "clair"
+   ],
+   "source": "photo-2026-11-23"
+  },
+  {
+   "gamme": "MILANN",
+   "coloris_commercial": "",
+   "produits_ids": [
+    "4002",
+    "4004",
+    "4005"
+   ],
+   "collections_flux": [],
+   "teinte_client": "Blanc",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#EEECE9",
+   "image_representative": "https://www.sauthon.com/51827-large_default/product.jpg",
+   "style": [],
+   "couleurs": [
+    "blanc"
+   ],
+   "source": "photo-2026-11-23"
+  },
+  {
+   "gamme": "NEW YORK",
+   "coloris_commercial": "",
+   "produits_ids": [
+    "4165",
+    "4168",
+    "4169"
+   ],
+   "collections_flux": [],
+   "teinte_client": "Bois clair",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#C99A6E",
+   "image_representative": "https://www.sauthon.com/53634-large_default/product.jpg",
+   "style": [],
+   "couleurs": [
+    "clair",
+    "noir"
+   ],
+   "source": "photo-2026-11-23"
+  },
+  {
+   "gamme": "OPALE FIGUE",
+   "coloris_commercial": "",
+   "produits_ids": [
+    "266"
+   ],
+   "collections_flux": [],
+   "teinte_client": "Couleur",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#7A6F92",
+   "image_representative": "https://www.sauthon.com/35401-large_default/product.jpg",
+   "style": [],
+   "couleurs": [
+    "violet",
+    "blanc"
+   ],
+   "source": "photo-2026-11-23"
+  },
+  {
+   "gamme": "OPALINE",
+   "coloris_commercial": "",
+   "produits_ids": [
+    "4008",
+    "4010"
+   ],
+   "collections_flux": [],
+   "teinte_client": "Bois clair",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#C2B09B",
+   "image_representative": "https://www.sauthon.com/51913-large_default/product.jpg",
+   "style": [],
+   "couleurs": [
+    "clair",
+    "beige"
+   ],
+   "source": "photo-2026-11-23"
+  },
+  {
+   "gamme": "ORSINO",
+   "coloris_commercial": "",
+   "produits_ids": [
+    "3289"
+   ],
+   "collections_flux": [],
+   "teinte_client": "Couleur",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#EFD3B5",
+   "image_representative": "https://www.sauthon.com/42958-large_default/product.jpg",
+   "style": [],
+   "couleurs": [
+    "beige",
+    "clair",
+    "caramel"
+   ],
+   "source": "photo-2026-11-23"
+  },
+  {
+   "gamme": "PETIT CHOU",
+   "coloris_commercial": "",
+   "produits_ids": [
+    "3870"
+   ],
+   "collections_flux": [],
+   "teinte_client": "Couleur",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#EFE2D2",
+   "image_representative": "https://www.sauthon.com/48711-large_default/product.jpg",
+   "style": [],
+   "couleurs": [
+    "beige",
+    "clair"
+   ],
+   "source": "photo-2026-11-23"
+  },
+  {
+   "gamme": "PETIT COEUR",
+   "coloris_commercial": "",
+   "produits_ids": [
+    "3793"
+   ],
+   "collections_flux": [],
+   "teinte_client": "Couleur",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#C08270",
+   "image_representative": "https://www.sauthon.com/45294-large_default/product.jpg",
+   "style": [],
+   "couleurs": [
+    "terracotta",
+    "clair"
+   ],
+   "source": "photo-2026-11-23"
+  },
+  {
+   "gamme": "PETIT NUAGE",
+   "coloris_commercial": "",
+   "produits_ids": [
+    "3856"
+   ],
+   "collections_flux": [],
+   "teinte_client": "Couleur",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#2F3C4C",
+   "image_representative": "https://www.sauthon.com/45530-large_default/product.jpg",
+   "style": [],
+   "couleurs": [
+    "bleu",
+    "clair"
+   ],
+   "source": "photo-2026-11-23"
+  },
+  {
+   "gamme": "PROMENONS NOUS",
+   "coloris_commercial": "",
+   "produits_ids": [
+    "2960"
+   ],
+   "collections_flux": [],
+   "teinte_client": "Couleur",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#BCBFB3",
+   "image_representative": "https://www.sauthon.com/41488-large_default/product.jpg",
+   "style": [],
+   "couleurs": [
+    "sauge",
+    "clair"
+   ],
+   "source": "photo-2026-11-23"
+  },
+  {
+   "gamme": "PURE",
+   "coloris_commercial": "Blanc",
+   "produits_ids": [
+    "3606"
+   ],
+   "collections_flux": [],
+   "teinte_client": "Blanc",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#EDEDEB",
+   "image_representative": "https://www.sauthon.com/44389-large_default/product.jpg",
+   "style": [],
+   "couleurs": [
+    "blanc"
+   ],
+   "source": "photo-2026-11-23"
+  },
+  {
+   "gamme": "PURE",
+   "coloris_commercial": "Blanc & Silex",
+   "produits_ids": [
+    "3581"
+   ],
+   "collections_flux": [],
+   "teinte_client": "Blanc",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#F1F1F3",
+   "image_representative": "https://www.sauthon.com/44346-large_default/product.jpg",
+   "style": [],
+   "couleurs": [
+    "blanc",
+    "gris"
+   ],
+   "source": "photo-2026-11-23"
+  },
+  {
+   "gamme": "SOLENE",
+   "coloris_commercial": "",
+   "produits_ids": [
+    "4164",
+    "4166",
+    "4167"
+   ],
+   "collections_flux": [],
+   "teinte_client": "Couleur",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#CDB9A5",
+   "image_representative": "https://www.sauthon.com/53630-large_default/product.jpg",
+   "style": [],
+   "couleurs": [
+    "beige",
+    "clair"
+   ],
+   "source": "photo-2026-11-23"
+  },
+  {
+   "gamme": "SUNLIGHT",
+   "coloris_commercial": "",
+   "produits_ids": [
+    "2962"
+   ],
+   "collections_flux": [],
+   "teinte_client": "Blanc",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#F1E9E5",
+   "image_representative": "https://www.sauthon.com/43891-large_default/product.jpg",
+   "style": [],
+   "couleurs": [
+    "blanc",
+    "clair"
+   ],
+   "source": "photo-2026-11-23"
+  },
+  {
+   "gamme": "MOKKA",
+   "coloris_commercial": "Blanc",
+   "produits_ids": [
+    "4122",
+    "4123",
+    "4126",
+    "4127",
+    "4151",
+    "4149"
+   ],
+   "collections_flux": [],
+   "teinte_client": "Blanc",
+   "teinte_secondaire": null,
+   "couleur_accent": null,
+   "hex_approx": "#F2F1EE",
+   "image_representative": "https://www.sauthon.com/53680-large_default/product.jpg",
+   "style": [],
+   "couleurs": [
+    "blanc",
+    "fonce"
+   ],
+   "source": "photo-2026-11-23"
+  }
+ ]
+}

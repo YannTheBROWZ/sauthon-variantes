@@ -20,6 +20,10 @@ affichés sur les fiches produit de [sauthon.com](https://www.sauthon.com) par u
 4. Le tag GTM ([tag/tag-gtm-variantes.html](tag/tag-gtm-variantes.html)) charge ce fichier sur chaque fiche produit.
    Il n'y a rien à republier dans GTM quand le catalogue change.
 
+## Popup « Votre chambre idéale vous attend »
+
+Son code et son catalogue sont dans `docs/reco/`, recalculés par une tâche à part ([reco/README.md](reco/README.md)).
+
 ## Encart « Pour compléter »
 
 Le second tag GTM ([tag/tag-gtm-pour-completer.html](tag/tag-gtm-pour-completer.html)) propose sous le bouton panier
