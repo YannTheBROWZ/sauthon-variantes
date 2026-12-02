@@ -13,6 +13,8 @@ on:
     branches: [main]
     paths:
       - 'reco/build/**'
+      # nouvelle version de la popup : publiée sur les pages sans attendre la tâche de nuit
+      - 'docs/reco/popup.js'
       - '.github/workflows/reco.yml'
 
 permissions:
