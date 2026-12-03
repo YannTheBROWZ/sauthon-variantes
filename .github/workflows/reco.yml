@@ -1,12 +1,17 @@
 name: Catalogue de la popup « Votre chambre idéale vous attend »
 
-# Recalcule chaque nuit le catalogue de la popup (prix, offres, disponibilité, photos) et le publie avec les autres
-# données : docs/reco/catalogue.json, copié par le serveur de Sauthon dans https://docs.sauthon.com/CRO/reco/.
+# Recalcule le catalogue de la popup (prix, offres, disponibilité, photos) et le publie avec les autres données :
+# docs/reco/catalogue.json, copié par le serveur de Sauthon dans https://docs.sauthon.com/CRO/reco/.
 # Le code de la popup (docs/reco/popup.js) ne change qu'à chaque nouvelle version, poussée à la main.
 on:
+  # juste après chaque « Régénérer les variantes » (deux fois par jour) : les tâches planifiées de ce dépôt partent
+  # avec des heures de retard, et les créneaux propres au catalogue n'étaient jamais partis (03/12/2026)
+  workflow_run:
+    workflows: ['Régénérer les variantes']
+    types: [completed]
+  # créneaux gardés en secours
   schedule:
     - cron: '30 2 * * *'
-    # second passage dans la journée : rattrape un échec du matin (flux ou site indisponible)
     - cron: '20 14 * * *'
   workflow_dispatch:
   push:
