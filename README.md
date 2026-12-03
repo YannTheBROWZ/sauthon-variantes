@@ -172,3 +172,5 @@ Petit Coeur / Petit Nuage / Petit Soleil (FJ, DX, MA) étaient déjà reliés pa
 `docs/meta/` contient des images et un flux supplémentaire pour le catalogue Meta, servis par GitHub Pages (par exemple
 <https://yannthebrowz.github.io/sauthon-variantes/meta/black-november/flux-supplementaire.csv>). La tâche
 *Régénérer les variantes* les publie avec le reste de `docs/`, sans les modifier.
+`docs/meta/fin-annee-es/` et `docs/meta/fin-annee-it/` reprennent les images de `fin-annee/` avec le bandeau traduit
+(« Cambiador Gratis », « Fasciatoio in Omaggio ») pour les catalogues [Sauthon] Flux ES et [Sauthon] Flux IT.
