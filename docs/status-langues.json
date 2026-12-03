@@ -1,6 +1,6 @@
 {
-  "genere_le": "2026-12-02T12:05:53Z",
-  "t": 1796213153,
+  "genere_le": "2026-12-03T02:11:51Z",
+  "t": 1796263911,
   "statut": "ok",
   "langues": {
     "es": {
@@ -8,12 +8,12 @@
       "publie": true,
       "erreurs": [],
       "avertissements": [],
-      "produits_flux": 1652,
+      "produits_flux": 1654,
       "produits_relies": 924,
       "groupes_variantes": 265,
       "fiches_composition": 204,
       "francais": {
-        "produits_relies": 952,
+        "produits_relies": 953,
         "groupes_variantes": 267,
         "fiches_composition": 227
       },
@@ -179,19 +179,19 @@
         "sans_traduction": [],
         "collisions": []
       },
-      "version_en_ligne": "2026-12-02T12:05:53Z"
+      "version_en_ligne": "2026-12-03T02:11:51Z"
     },
     "it": {
       "statut": "ok",
       "publie": true,
       "erreurs": [],
       "avertissements": [],
-      "produits_flux": 1652,
+      "produits_flux": 1654,
       "produits_relies": 922,
       "groupes_variantes": 263,
       "fiches_composition": 202,
       "francais": {
-        "produits_relies": 952,
+        "produits_relies": 953,
         "groupes_variantes": 267,
         "fiches_composition": 227
       },
@@ -364,7 +364,7 @@
         "sans_traduction": [],
         "collisions": []
       },
-      "version_en_ligne": "2026-12-02T12:05:53Z"
+      "version_en_ligne": "2026-12-03T02:11:51Z"
     }
   }
 }

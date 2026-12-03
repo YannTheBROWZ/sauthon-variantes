@@ -1,13 +1,13 @@
 {
-  "genere_le": "2026-12-02T12:05:53Z",
-  "produits_flux": 1652,
-  "produits_relies": 952,
+  "genere_le": "2026-12-03T02:11:51Z",
+  "produits_flux": 1654,
+  "produits_relies": 953,
   "groupes_variantes": 267,
   "fiches_composition": 227,
-  "packs_lus": "122/126",
+  "packs_lus": "124/128",
   "packs_supprimes": [],
   "pour_completer": {
-    "fiches": 109,
+    "fiches": 111,
     "plans": 28,
     "ajouts_auto": [
       {
@@ -23,6 +23,20 @@
         "plan": 3649,
         "nom_plan": "Dispositif à langer Mokka",
         "source": "commode du pack"
+      },
+      {
+        "fiche": 4170,
+        "titre": "Chambre bébé duo: Lit bébé 70x140 évolutif et commode à langer XXL 6 tiroirs ARTY",
+        "plan": 4134,
+        "nom_plan": "Dispositif à langer coulissant Arty XXL",
+        "source": "commode du pack"
+      },
+      {
+        "fiche": 4171,
+        "titre": "Chambre bébé duo: Lit bébé 60x120, commode à langer XXL 6 tiroirs décor ARTY",
+        "plan": 4134,
+        "nom_plan": "Dispositif à langer coulissant Arty XXL",
+        "source": "commode du pack"
       }
     ],
     "retraits": [
@@ -34,35 +48,35 @@
     ],
     "a_valider": []
   },
-  "encart_fiches": 674,
+  "encart_fiches": 676,
   "encart": {
-    "fiches": 674,
-    "lignes": 1615,
+    "fiches": 676,
+    "lignes": 1625,
     "roles": {
-      "dr": 131,
-      "ml": 240,
+      "dr": 133,
+      "ml": 242,
       "so": 11,
-      "co": 847,
-      "ma": 235,
-      "pl": 109,
+      "co": 849,
+      "ma": 237,
+      "pl": 111,
       "ho": 33,
       "pa": 9
     },
-    "coups_de_coeur": 233,
+    "coups_de_coeur": 235,
     "publiees_par_regle": {
       "complement_demande": 659,
       "matelas_lit_junior": 11,
       "sommier": 11,
-      "matelas_lit_demande": 214,
+      "matelas_lit_demande": 216,
       "matelas_langer_accessoire": 77,
-      "matelas_langer_defaut": 117,
+      "matelas_langer_defaut": 119,
       "tour_de_lit": 23,
-      "plan": 109,
+      "plan": 111,
       "matelas_langer_a_confirmer": 23,
       "matelas_lit_autre": 15,
       "matelas_langer_lit_combine": 53,
       "housse": 5,
-      "complement_herite": 65
+      "complement_herite": 67
     },
     "a_valider_par_regle": {
       "matelas_lit_a_corriger": 2
