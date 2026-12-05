@@ -1,5 +1,5 @@
 {
-"releve": "05/12/2026 21:37",
+"releve": "05/12/2026 21:58",
 "produits": {
 "6": {
 "a": "available",
@@ -261,7 +261,7 @@
 "a": "available",
 "m": "",
 "d": "Disponible - Expédié sous 72h",
-"q": 20,
+"q": 19,
 "o": 1,
 "t": "Commode 3 tiroirs Serena"
 },
@@ -277,7 +277,7 @@
 "a": "available",
 "m": "",
 "d": "Disponible - Expédié sous 72h",
-"q": 8,
+"q": 7,
 "o": 1,
 "t": "Dispositif à langer 15kg dessus intégral Serena"
 },
