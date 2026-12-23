@@ -1,10 +1,10 @@
 {
-  "genere_le": "2026-12-23T09:59:40Z",
-  "produits_flux": 1650,
-  "produits_relies": 951,
+  "genere_le": "2026-12-23T19:46:55Z",
+  "produits_flux": 1648,
+  "produits_relies": 949,
   "groupes_variantes": 266,
-  "fiches_composition": 227,
-  "packs_lus": "124/128",
+  "fiches_composition": 226,
+  "packs_lus": "123/127",
   "packs_supprimes": [],
   "pour_completer": {
     "fiches": 111,
@@ -51,9 +51,9 @@
   "encart_fiches": 676,
   "encart": {
     "fiches": 676,
-    "lignes": 1624,
+    "lignes": 1625,
     "roles": {
-      "dr": 133,
+      "dr": 134,
       "ml": 243,
       "so": 11,
       "co": 846,
@@ -64,7 +64,7 @@
     },
     "coups_de_coeur": 236,
     "publiees_par_regle": {
-      "complement_demande": 656,
+      "complement_demande": 655,
       "matelas_lit_junior": 11,
       "sommier": 11,
       "matelas_lit_demande": 217,
@@ -74,7 +74,7 @@
       "plan": 111,
       "matelas_langer_a_confirmer": 23,
       "matelas_lit_autre": 15,
-      "matelas_langer_lit_combine": 53,
+      "matelas_langer_lit_combine": 55,
       "housse": 5,
       "complement_herite": 67
     },

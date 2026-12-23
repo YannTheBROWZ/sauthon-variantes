@@ -1,6 +1,6 @@
 {
-  "genere_le": "2026-12-23T09:59:40Z",
-  "t": 1798019980,
+  "genere_le": "2026-12-23T19:46:55Z",
+  "t": 1798055215,
   "statut": "ok",
   "langues": {
     "es": {
@@ -8,14 +8,14 @@
       "publie": true,
       "erreurs": [],
       "avertissements": [],
-      "produits_flux": 1650,
-      "produits_relies": 922,
+      "produits_flux": 1648,
+      "produits_relies": 919,
       "groupes_variantes": 264,
-      "fiches_composition": 204,
+      "fiches_composition": 202,
       "francais": {
-        "produits_relies": 951,
+        "produits_relies": 949,
         "groupes_variantes": 266,
-        "fiches_composition": 227
+        "fiches_composition": 226
       },
       "produits_retires": {
         "4051": "titre provisoire dans cette langue (« new », « copia de… »)",
@@ -52,11 +52,11 @@
       "non_publies": {
         "groupe de moins de 2 produits dans cette langue": 2,
         "composition d'un produit absent, sans nom, au titre provisoire ou à l'adresse refusée": 21,
-        "composition de moins de 2 choix dans cette langue": 2
+        "composition de moins de 2 choix dans cette langue": 3
       },
       "choix_retires": {
         "absent, sans nom, titre provisoire ou adresse refusée": 6,
-        "choix de composition absent ou sans traduction": 13
+        "choix de composition absent ou sans traduction": 12
       },
       "titres_identiques_au_francais": [
         "374",
@@ -179,21 +179,21 @@
         "sans_traduction": [],
         "collisions": []
       },
-      "version_en_ligne": "2026-12-23T09:59:40Z"
+      "version_en_ligne": "2026-12-23T19:46:55Z"
     },
     "it": {
       "statut": "ok",
       "publie": true,
       "erreurs": [],
       "avertissements": [],
-      "produits_flux": 1650,
-      "produits_relies": 920,
+      "produits_flux": 1648,
+      "produits_relies": 917,
       "groupes_variantes": 262,
-      "fiches_composition": 202,
+      "fiches_composition": 200,
       "francais": {
-        "produits_relies": 951,
+        "produits_relies": 949,
         "groupes_variantes": 266,
-        "fiches_composition": 227
+        "fiches_composition": 226
       },
       "produits_retires": {
         "3039": "sans nom dans cette langue",
@@ -232,11 +232,11 @@
       "non_publies": {
         "groupe de moins de 2 produits dans cette langue": 4,
         "composition d'un produit absent, sans nom, au titre provisoire ou à l'adresse refusée": 22,
-        "composition de moins de 2 choix dans cette langue": 3
+        "composition de moins de 2 choix dans cette langue": 4
       },
       "choix_retires": {
         "absent, sans nom, titre provisoire ou adresse refusée": 8,
-        "choix de composition absent ou sans traduction": 14
+        "choix de composition absent ou sans traduction": 13
       },
       "titres_identiques_au_francais": [
         "374",
@@ -364,7 +364,7 @@
         "sans_traduction": [],
         "collisions": []
       },
-      "version_en_ligne": "2026-12-23T09:59:40Z"
+      "version_en_ligne": "2026-12-23T19:46:55Z"
     }
   }
 }
