@@ -1,6 +1,6 @@
 {
-  "genere_le": "2026-12-27T18:41:06Z",
-  "t": 1798396866,
+  "genere_le": "2026-12-28T11:23:43Z",
+  "t": 1798457023,
   "statut": "ok",
   "langues": {
     "es": {
@@ -179,7 +179,7 @@
         "sans_traduction": [],
         "collisions": []
       },
-      "version_en_ligne": "2026-12-27T18:41:06Z"
+      "version_en_ligne": "2026-12-28T11:23:43Z"
     },
     "it": {
       "statut": "ok",
@@ -364,7 +364,7 @@
         "sans_traduction": [],
         "collisions": []
       },
-      "version_en_ligne": "2026-12-27T18:41:06Z"
+      "version_en_ligne": "2026-12-28T11:23:43Z"
     }
   }
 }
